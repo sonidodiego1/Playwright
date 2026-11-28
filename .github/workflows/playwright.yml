@@ -14,28 +14,15 @@ jobs:
           node-version: lts/*
       - name: Install dependencies
         run: npm ci
-      #- name: Azure login
-      #  uses: azure/login@v3
-     #   with:
-     #     client-id: ${{ vars.AZURE_CLIENT_ID }}
-    #      tenant-id: ${{ vars.AZURE_TENANT_ID }}
-    #      subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
-    #      enable-AzPSSession: true
-    #      max-context-population: -1
-
       - name: Azure login
         uses: azure/login@v3
         with:
-          client-id: ${{ vars.AZURE_CLIENT_ID }}
-          tenant-id: ${{ vars.AZURE_TENANT_ID }}
-          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
-          client-secret: ${{ secrets.AZURE_CLIENT_SECRET }}
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
           enable-AzPSSession: true
           max-context-population: -1
-    
       - name: Run Playwright tests
-        env: 
-         PLAYWRIGHT_SERVICE_URL: ${{vars.PLAYWRIGHT_SERVICE_URL}}
+        env:
+          PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
         run: npx playwright test --config=playwright.service.config.ts --workers=4
       - uses: actions/upload-artifact@v5
         if: ${{ !cancelled() }}
