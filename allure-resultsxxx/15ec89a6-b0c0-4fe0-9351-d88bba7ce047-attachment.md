@@ -1,0 +1,3167 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 006-MoreValidations.spec.js >> @Web Visual inspection
+- Location: tests\006-MoreValidations.spec.js:46:1
+
+# Error details
+
+```
+Error: expect(Buffer).toMatchSnapshot(expected) failed
+
+  14511 pixels (ratio 0.02 of all image pixels) are different.
+
+  Snapshot: landing.png
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Configura tu navegación
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - paragraph [ref=e8]: El contenido de El Correo es fruto del trabajo de los más de 1.000 periodistas que forman parte del Grupo Vocento y se encuentra financiado por publicidad y suscripciones premium.
+          - paragraph [ref=e9]: Para acceder al contenido le ofrecemos una modalidad de navegación que le permite acceder y leer la totalidad de contenidos no cerrados a suscripción premium sin instalación de cookies y tecnologías similares. Por tanto, usted podrá navegar sin que llevemos a cabo ningún tratamiento de datos basado en su consentimiento, como, por ejemplo, sin que nosotros o terceros podamos realizar un seguimiento sobre usted, o sin que podamos mostrarle publicidad y contenidos personalizados.
+          - paragraph [ref=e10]:
+            - text: Puedes encontrar información sobre el tratamiento de datos en nuestra
+            - link "Política de Cookies" [ref=e12] [cursor=pointer]:
+              - /url: javascript:Didomi.preferences.show()
+            - text: y sobre la propiedad de este sitio en el
+            - link "Aviso Legal" [ref=e13] [cursor=pointer]:
+              - /url: /aviso-legal.html
+            - text: .
+        - button "Rechazar y pagar" [ref=e14] [cursor=pointer]
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: En caso de que quiera navegar en nuestra página web de un modo personalizado, con publicidad y contenidos adaptados a su perfil (excluido el contenido para suscriptores), podrá hacerlo aceptando las cookies y tecnologías similares que nos ayudan a ofrecer un contenido y una publicidad acorde a sus intereses. La publicidad personalizada es esencial para su eficacia tanto para los consumidores como para los anunciantes. Además, para que podamos mejorar la recomendación de contenidos relevantes para usted requerimos de capacidades de personalización.
+          - paragraph [ref=e19]:
+            - text: Puede retirar su consentimiento o configurar sus preferencias en cualquier momento haciendo clic en este link "
+            - link "Configurar" [ref=e21] [cursor=pointer]:
+              - /url: javascript:Didomi.preferences.show('purposes')
+            - text: "\" y acceder a la información sobre la propiedad de este sitio en el"
+            - link "Aviso Legal" [ref=e22] [cursor=pointer]:
+              - /url: /aviso-legal.html
+            - text: .
+          - paragraph [ref=e23]:
+            - text: Con su consentimiento, nosotros y
+            - link "nuestros 678 socios" [ref=e24] [cursor=pointer]:
+              - /url: javascript:Didomi.preferences.show('vendors')
+            - text: usamos cookies o tecnologías similares para almacenar, acceder y procesar datos personales, como sus visitas a esta página web, las direcciones IP y los identificadores de cookies. Algunos socios no le piden consentimiento para procesar tus datos y se amparan en su interés legítimo. Puede configurar sus preferencias en cualquier momento u obtener más información visitando nuestra
+            - link "Política de Cookies" [ref=e25] [cursor=pointer]:
+              - /url: javascript:Didomi.preferences.show()
+            - text: .
+          - generic [ref=e26]:
+            - text: "We and our partners process data for the following purposes:"
+            - list [ref=e27]:
+              - listitem [ref=e28]: Create profiles for personalised advertising
+              - listitem [ref=e29]: Create profiles to personalise content
+              - listitem [ref=e30]: Develop and improve services
+              - listitem [ref=e31]: Identify devices based on information actively requested
+              - listitem [ref=e32]: Measure advertising performance
+              - listitem [ref=e33]: Measure content performance
+              - listitem [ref=e34]: Store and/or access information on a device
+              - listitem [ref=e35]: Understand audiences through statistics or combinations of data from different sources
+              - listitem [ref=e36]: Use limited data to select advertising
+              - listitem [ref=e37]: Use limited data to select content
+              - listitem [ref=e38]: Use precise geolocation data
+              - listitem [ref=e39]: Use profiles to select personalised advertising
+              - listitem [ref=e40]: Use profiles to select personalised content
+        - button "Aceptar y continuar" [ref=e41] [cursor=pointer]
+  - link "Saltar al contenido" [ref=e42] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e43]:
+    - generic [ref=e47]:
+      - button "Desplegar menú principal" [ref=e48] [cursor=pointer]
+      - generic [ref=e49]:
+        - heading [level=1] [ref=e50]:
+          - link [ref=e51] [cursor=pointer]:
+            - /url: https://www.elcorreo.com
+            - img "El Correo - Diario con las últimas noticias, fotos y vídeos de Bizkaia" [ref=e52]
+        - generic [ref=e53]:
+          - paragraph [ref=e54]: "Edición:"
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "Bizkaia":
+                - /url: https://www.elcorreo.com/
+            - listitem [ref=e57]:
+              - link "Araba/Álava" [ref=e58] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/alava/
+      - generic [ref=e60]:
+        - link "Suscríbete" [ref=e61] [cursor=pointer]:
+          - /url: https://secure.elcorreo.com/suscripcion#vca=suscribete&vso=elcorreo&vmc=on&vli=cabecera
+        - link [ref=e62] [cursor=pointer]:
+          - /url: https://secure.elcorreo.com/identidad/inicio
+        - link [ref=e66] [cursor=pointer]:
+          - /url: https://areapersonal.elcorreo.com/servicios/newsletters.html
+      - navigation [ref=e71]:
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "Portada" [ref=e74] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/
+          - listitem [ref=e75]:
+            - link "Bizkaia" [ref=e76] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/bizkaia/
+          - listitem [ref=e77]:
+            - link "Opinión" [ref=e78] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/opinion/
+          - listitem [ref=e79]:
+            - link "Elecciones 29N" [ref=e80] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/elecciones/generales/
+          - listitem [ref=e81]:
+            - link "Política" [ref=e82] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/politica/
+          - listitem [ref=e83]:
+            - link "Mundo" [ref=e84] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/internacional/
+          - listitem [ref=e85]:
+            - link "Economía" [ref=e86] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/economia/
+          - listitem [ref=e87]:
+            - link "Deportes" [ref=e88] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/deportes/
+          - listitem [ref=e89]:
+            - link "Athletic" [ref=e90] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/athletic/
+          - listitem [ref=e91]:
+            - link "Sociedad" [ref=e92] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/sociedad/
+          - listitem [ref=e93]:
+            - link "Vivir" [ref=e94] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/vivir/
+          - listitem [ref=e95]:
+            - link "Cultura" [ref=e96] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/culturas/
+          - listitem [ref=e97]:
+            - link "Jaiak" [ref=e98] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/jaiak/
+          - listitem [ref=e99]:
+            - link "Zurekin" [ref=e100] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/zurekin/
+  - generic [ref=e101]:
+    - generic [ref=e105]:
+      - article [ref=e107]:
+        - figure [ref=e108]:
+          - 'img "Feijóo, entre gritos e insultos en Eibar: «No voy a elegir entre bombas y pedradas. ¿Esto es normalidad?»" [ref=e110]'
+        - generic [ref=e112]:
+          - heading [level=2] [ref=e113]:
+            - 'link "Feijóo, entre gritos e insultos en Eibar: «No voy a elegir entre bombas y pedradas. ¿Esto es normalidad?»" [ref=e114] [cursor=pointer]':
+              - /url: /politica/feijoo-gritos-insultos-eibar-elegir-bombas-pedradas-20261117125554-nt.html
+          - paragraph [ref=e115]: El líder del PP arropa al candidato por Gipuzkoa Jon Echeverría y asegura que «siempre seré más cercano a Santiago Abascal, con todo lo que nos diferencia, que a Arnaldo Otegi»
+          - paragraph [ref=e116]:
+            - link "Jesús J. Hernández" [ref=e118] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/autor/jesus-j-hernandez-173.html
+        - list [ref=e120]:
+          - listitem [ref=e121]:
+            - link "Feijóo pide en Bilbao el «voto prestado» a los «desencantados» de PNV y PSE" [ref=e122] [cursor=pointer]:
+              - /url: /politica/feijoo-pide-bilbao-voto-prestado-desencantados-pnv-20261117143227-nt.html
+      - generic [ref=e124]:
+        - article [ref=e126]:
+          - figure [ref=e127]:
+            - link "Las trabajadoras se abrazan afectadas tras tener que cancelar la presentación." [ref=e128] [cursor=pointer]:
+              - /url: /alava/araba/sindicatos-revientan-presentacion-red-atencion-cuidados-paliativos-20261117131345-nt.html
+              - img "Las trabajadoras se abrazan afectadas tras tener que cancelar la presentación." [ref=e129]
+              - paragraph [ref=e131]
+          - generic [ref=e138]:
+            - heading [level=2] [ref=e139]:
+              - link "Los sindicatos revientan la presentación de la red de atención de cuidados paliativos pediátricos de Osakidetza" [ref=e140] [cursor=pointer]:
+                - /url: /alava/araba/sindicatos-revientan-presentacion-red-atencion-cuidados-paliativos-20261117131345-nt.html
+            - paragraph [ref=e141]:
+              - link "Ania Ibáñez" [ref=e143] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/ania-ibanez-7614.html
+        - article [ref=e145]:
+          - generic [ref=e146]:
+            - heading [level=2] [ref=e147]:
+              - link "El Gobierno vasco aprueba una OPE de 2.948 plazas para los próximos tres años" [ref=e148] [cursor=pointer]:
+                - /url: /economia/gobierno-vasco-aprueba-ope-2948-plazas-proximos-20261117131235-nt.html
+            - paragraph [ref=e149]: La oferta pública contempla 856 en Educación y 402 en la Ertzaintza para renovar una plantilla en la que uno de cada cuatro empleados se jubilará en cuatro años
+            - paragraph [ref=e150]:
+              - link "Lucas Irigoyen" [ref=e152] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/lucas-irigoyen-4995.html
+        - article [ref=e154]:
+          - figure [ref=e155]:
+            - link [ref=e156] [cursor=pointer]:
+              - /url: /deportes/futbol/muere-blas-ziarreta-historico-entrenador-futbol-vizcaino-20261117102714-nt.html
+              - img "Muere Blas Ziarreta, el último sabio del fútbol en Bizkaia" [ref=e157]
+          - generic [ref=e158]:
+            - heading [level=2] [ref=e159]:
+              - link "Muere Blas Ziarreta, el último sabio del fútbol en Bizkaia" [ref=e160] [cursor=pointer]:
+                - /url: /deportes/futbol/muere-blas-ziarreta-historico-entrenador-futbol-vizcaino-20261117102714-nt.html
+            - paragraph [ref=e161]: Jon Rivas
+      - generic [ref=e163]:
+        - article [ref=e165]:
+          - figure [ref=e166]:
+            - link [ref=e167] [cursor=pointer]:
+              - /url: /culturas/cine/james-bond-licencia-machista-20261117183507-nt.html
+              - img "Robert Pattinson en la primera imagen de la nueva película que dirigirá Denis Villeneuve." [ref=e168]
+          - generic [ref=e169]:
+            - paragraph [ref=e170]: Un nuevo 007
+            - heading [level=2] [ref=e171]:
+              - link "Un James Bond sin licencia machista" [ref=e172] [cursor=pointer]:
+                - /url: /culturas/cine/james-bond-licencia-machista-20261117183507-nt.html
+            - paragraph [ref=e173]: Robert Pattinson encarnará a un icono de la masculinidad que condena a las mujeres a su cama o a la muerte
+            - paragraph [ref=e174]:
+              - link "Oskar Belategui" [ref=e176] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/oskar-belategui-102.html
+              - text: Bilbao
+            - list [ref=e178]:
+              - listitem [ref=e179]:
+                - link "Seis actores para un inmortal 007" [ref=e180] [cursor=pointer]:
+                  - /url: /culturas/cine/seis-actores-inmortal-007-20261117183604-nt.html
+        - article [ref=e182]:
+          - figure [ref=e183]:
+            - link [ref=e184] [cursor=pointer]:
+              - /url: /elecciones/generales/presidente-prensa-rosa-puedo-vivir-begona-20261117174421-ntrc.html
+              - 'img "El presidente, también en la prensa rosa: «No puedo vivir sin Begoña»" [ref=e185]'
+          - generic [ref=e186]:
+            - heading [level=2] [ref=e187]:
+              - 'link "El presidente, también en la prensa rosa: «No puedo vivir sin Begoña»" [ref=e188] [cursor=pointer]':
+                - /url: /elecciones/generales/presidente-prensa-rosa-puedo-vivir-begona-20261117174421-ntrc.html
+            - paragraph [ref=e189]:
+              - link "Pedro Marín" [ref=e191] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/pedro-marin-7698.html
+        - article [ref=e193]:
+          - figure [ref=e194]:
+            - link [ref=e195] [cursor=pointer]:
+              - /url: /bizkaiadmoda/moda/firma-vasca-moda-estrena-tienda-centro-bilbao-cola-abrir-20261117124046-nt.html
+              - img "Una firma vasca de moda estrena tienda en el centro de Bilbao con cola antes de abrir" [ref=e196]
+          - generic [ref=e197]:
+            - heading [level=2] [ref=e198]:
+              - link "Una firma vasca de moda estrena tienda en el centro de Bilbao con cola antes de abrir" [ref=e199] [cursor=pointer]:
+                - /url: /bizkaiadmoda/moda/firma-vasca-moda-estrena-tienda-centro-bilbao-cola-abrir-20261117124046-nt.html
+            - paragraph [ref=e200]:
+              - link "Silvia Andrés" [ref=e202] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/silvia-andres-6539.html
+    - generic [ref=e206]:
+      - generic [ref=e208]:
+        - article [ref=e210]:
+          - figure [ref=e211]:
+            - link [ref=e212] [cursor=pointer]:
+              - /url: /internacional/eeuu/nuevo-analisis-forense-concluye-jeffrey-epstein-suicido-20261117210617-ntrc.html
+              - img "Una foto policial de Jeffrey Epstein" [ref=e213]
+          - generic [ref=e214]:
+            - heading [level=2] [ref=e215]:
+              - 'link "Un nuevo análisis forense concluye que Jeffrey Epstein no se suicidó: fue homicidio por estrangulamiento" [ref=e216] [cursor=pointer]':
+                - /url: /internacional/eeuu/nuevo-analisis-forense-concluye-jeffrey-epstein-suicido-20261117210617-ntrc.html
+            - paragraph [ref=e217]:
+              - link "Javier Ansorena" [ref=e219] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/javier-ansorena-7572.html
+        - article [ref=e221]:
+          - figure [ref=e222]:
+            - link [ref=e223] [cursor=pointer]:
+              - /url: /athletic/supremo-razon-athletic-madrid-laliga-20261117164046-nt.html
+              - img "El Supremo da la razón al Athletic y al Madrid contra LaLiga" [ref=e224]
+          - generic [ref=e225]:
+            - heading [level=2] [ref=e226]:
+              - link "El Supremo da la razón al Athletic y al Madrid contra LaLiga" [ref=e227] [cursor=pointer]:
+                - /url: /athletic/supremo-razon-athletic-madrid-laliga-20261117164046-nt.html
+            - paragraph [ref=e228]:
+              - link "Juanma Mallo" [ref=e230] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/juanma-mallo-90.html
+      - generic [ref=e232]:
+        - article [ref=e234]:
+          - figure [ref=e235]:
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /alava/araba/tres-ladrones-cuelan-recinto-ajuria-enea-fugaban-intento-robo-vitoria-20261117140907-nt.html
+              - img "Exterior del Palacio de Ajuria Enea, en Vitoria." [ref=e237]
+          - generic [ref=e238]:
+            - heading [level=2] [ref=e239]:
+              - link "Tres ladrones se cuelan en Ajuria Enea cuando se fugaban de un robo en Vitoria" [ref=e240] [cursor=pointer]:
+                - /url: /alava/araba/tres-ladrones-cuelan-recinto-ajuria-enea-fugaban-intento-robo-vitoria-20261117140907-nt.html
+            - paragraph [ref=e241]:
+              - link "Nuria Nuño" [ref=e243] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/nuria-nuno-161.html
+        - article [ref=e245]:
+          - figure [ref=e246]:
+            - link [ref=e247] [cursor=pointer]:
+              - /url: /bizkaia/joven-anos-detenido-arrigorriaga-disturbios-tras-fallida-20261117190439-nt.html
+              - img "Un joven de 19 años, detenido en Arrigorriaga por los disturbios tras la fallida visita de Vito Quiles a Bilbao" [ref=e248]
+          - generic [ref=e249]:
+            - heading [level=2] [ref=e250]:
+              - link "Un joven de 19 años, detenido en Arrigorriaga por los disturbios tras la fallida visita de Vito Quiles a Bilbao" [ref=e251] [cursor=pointer]:
+                - /url: /bizkaia/joven-anos-detenido-arrigorriaga-disturbios-tras-fallida-20261117190439-nt.html
+            - paragraph [ref=e252]:
+              - link "Juanma Mallo" [ref=e254] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/juanma-mallo-90.html
+    - generic [ref=e260]:
+      - generic [ref=e262]:
+        - article [ref=e264]:
+          - figure "Esther Martínez admira las vistas desde el Muelle de Olabeaga. (Ivonne Iturgaiz)" [ref=e265]:
+            - img "Esther Martínez admira las vistas desde el Muelle de Olabeaga." [ref=e267]
+            - generic [aria-hidden] [ref=e269]: Esther Martínez admira las vistas desde el Muelle de Olabeaga. (Ivonne Iturgaiz)
+          - generic [ref=e270]:
+            - heading [level=2] [ref=e271]:
+              - 'link "Esther Martínez: «Muchas mujeres sufren el síndrome del impostor, a mí me ha pasado»" [ref=e272] [cursor=pointer]':
+                - /url: /politica/esther-martinez-mujeres-sufren-sindrome-impostor-pasado-20261117010134-nt.html
+            - paragraph [ref=e273]: Sergio García Bilbao
+          - list [ref=e275]:
+            - listitem [ref=e276]:
+              - link "«Bad Bunny es la leche y eso que no se le entiende»" [ref=e277] [cursor=pointer]:
+                - /url: /politica/bad-bunny-leche-entiende-20261117010127-nt.html
+            - listitem [ref=e278]:
+              - 'link "Vídeo La pregunta rápida a los candidatos: ¿cuándo fue la última vez que sintió vergüenza?" [ref=e279] [cursor=pointer]':
+                - /url: /elecciones/generales/pregunta-rapida-candidatos-ultima-vez-sintio-verguenza-20261117010102-nt.html
+        - article [ref=e281]:
+          - figure "Pisos en construcción en Bilbao. (Jordi Alemany)" [ref=e282]:
+            - link [ref=e283] [cursor=pointer]:
+              - /url: /economia/compra-vivienda-euskadi-desploma-20261117104622-nt.html
+              - img "Pisos en construcción en Bilbao." [ref=e284]
+            - generic [aria-hidden] [ref=e285]: Pisos en construcción en Bilbao. (Jordi Alemany)
+          - generic [ref=e286]:
+            - heading [level=2] [ref=e287]:
+              - link "La compra de vivienda en Euskadi se desploma un 23%" [ref=e288] [cursor=pointer]:
+                - /url: /economia/compra-vivienda-euskadi-desploma-20261117104622-nt.html
+            - paragraph [ref=e289]:
+              - link "Gonzalo Ruiz" [ref=e291] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/gonzalo-ruiz-6876.html
+        - article [ref=e293]:
+          - figure "Paco Torné, que regenta el bar Rasputin, rescata a cientos de perros al año." [ref=e294]:
+            - link [ref=e295] [cursor=pointer]:
+              - /url: /bizkaiadmoda/paco-hostelero-bilbaino-cliente-ataco-cuchillo-rescata-20261117121953-nt.html
+              - img "Paco Torné, que regenta el bar Rasputin, rescata a cientos de perros al año." [ref=e296]
+            - generic [aria-hidden] [ref=e297]: Paco Torné, que regenta el bar Rasputin, rescata a cientos de perros al año.
+          - generic [ref=e298]:
+            - heading [level=2] [ref=e299]:
+              - link "Paco, el hostelero bilbaíno al que un cliente atacó con un cuchillo y rescata cientos de perros al año" [ref=e300] [cursor=pointer]:
+                - /url: /bizkaiadmoda/paco-hostelero-bilbaino-cliente-ataco-cuchillo-rescata-20261117121953-nt.html
+            - paragraph [ref=e301]:
+              - link "Virginia Melchor" [ref=e303] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/virginia-melchor-356.html
+          - list [ref=e305]:
+            - listitem [ref=e306]:
+              - link "«No quería pagar la cerveza»" [ref=e307] [cursor=pointer]:
+                - /url: /bizkaia/hombre-ataca-cuchillo-dueno-clientes-bar-bilbao-20261116135900-nt.html
+        - article [ref=e311]:
+          - figure [ref=e312]:
+            - link [ref=e314] [cursor=pointer]:
+              - /url: /contentfactory/post/2026/11/17/xiaomi-xiaomi-le-da-la-vuelta-al-movil/?utm_source=vnews&utm_medium=apoyo&utm_campaign=18-pro-series_5
+              - img "XIAOMI LE DA LA VUELTA AL MÓVIL CON NUEVA PANTALLA TRASERA" [ref=e315]
+          - generic [ref=e316]:
+            - paragraph [ref=e317]: ASÍ ES EL XIAOMI 18 PRO SERIES
+            - paragraph [ref=e318]:
+              - link "XIAOMI LE DA LA VUELTA AL MÓVIL CON NUEVA PANTALLA TRASERA" [ref=e319] [cursor=pointer]:
+                - /url: /contentfactory/post/2026/11/17/xiaomi-xiaomi-le-da-la-vuelta-al-movil/?utm_source=vnews&utm_medium=apoyo&utm_campaign=18-pro-series_5
+            - generic [ref=e320]:
+              - paragraph [ref=e321]: Un proyecto con
+              - img "icon" [ref=e322]
+        - article [ref=e324]:
+          - figure "El ministro de Transformación Digital y de la Función Pública, Óscar López. (EP)" [ref=e325]:
+            - link [ref=e326] [cursor=pointer]:
+              - /url: /economia/trabajo/sueldo-funcionarios-subira-1400-4000-euros-adicionales-20261117131300-ntrc.html
+              - img "El ministro de Transformación Digital y de la Función Pública, Óscar López." [ref=e327]
+            - generic [aria-hidden] [ref=e328]: El ministro de Transformación Digital y de la Función Pública, Óscar López. (EP)
+          - generic [ref=e329]:
+            - heading [level=2] [ref=e330]:
+              - link "El Gobierno aprueba en plena campaña la mayor subida a los funcionarios en 34 años" [ref=e331] [cursor=pointer]:
+                - /url: /economia/trabajo/sueldo-funcionarios-subira-1400-4000-euros-adicionales-20261117131300-ntrc.html
+            - paragraph [ref=e332]:
+              - link "Wendy Dávila" [ref=e334] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/wendy-davila-7628.html
+        - article [ref=e336]:
+          - figure "Sede de la Agencia de Seguridad de EE UU. (E. C.)" [ref=e337]:
+            - link [ref=e338] [cursor=pointer]:
+              - /url: /internacional/eeuu/cadena-caidas-sistemas-afecta-agencia-seguridad-20261117210334-ntrc.html
+              - img "Sede de la Agencia de Seguridad de EE UU." [ref=e339]
+            - generic [aria-hidden] [ref=e340]: Sede de la Agencia de Seguridad de EE UU. (E. C.)
+          - generic [ref=e341]:
+            - heading [level=2] [ref=e342]:
+              - link "La cadena de caídas de sistemas afecta ahora a la Agencia de Seguridad de EE UU" [ref=e343] [cursor=pointer]:
+                - /url: /internacional/eeuu/cadena-caidas-sistemas-afecta-agencia-seguridad-20261117210334-ntrc.html
+            - paragraph [ref=e344]:
+              - link "Javier Ansorena" [ref=e346] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/javier-ansorena-7572.html
+              - text: Corresponsal. Nueva York
+        - article [ref=e348]:
+          - figure "(E. C.)" [ref=e349]:
+            - link [ref=e350] [cursor=pointer]:
+              - /url: /sociedad/criar-nino-euskadi-cuesta-media-900-euros-20261117133935-nt.html
+              - img "¿Cuánto cuesta criar a un niño en Euskadi? ¿Y a un adolescente?" [ref=e351]
+            - generic [aria-hidden] [ref=e352]: (E. C.)
+          - generic [ref=e353]:
+            - heading [level=2] [ref=e354]:
+              - link "¿Cuánto cuesta criar a un niño en Euskadi? ¿Y a un adolescente?" [ref=e355] [cursor=pointer]:
+                - /url: /sociedad/criar-nino-euskadi-cuesta-media-900-euros-20261117133935-nt.html
+            - paragraph [ref=e356]:
+              - link "Alba Peláez" [ref=e358] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/alba-pelaez-5792.html
+        - article [ref=e362]:
+          - figure [ref=e363]:
+            - link [ref=e365] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/content-local/lo-que-marca-la-diferencia-entre-un-comercio-mas-y-un-comercio-que-deja-huella/
+              - img "Lo que marca la diferencia entre un comercio más y un comercio que deja huella" [ref=e366]
+          - paragraph [ref=e368]:
+            - link "Lo que marca la diferencia entre un comercio más y un comercio que deja huella" [ref=e369] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/content-local/lo-que-marca-la-diferencia-entre-un-comercio-mas-y-un-comercio-que-deja-huella/
+      - generic [ref=e371]:
+        - generic [ref=e374]:
+          - paragraph [ref=e378]:
+            - link "Última hora" [ref=e379] [cursor=pointer]:
+              - /url: /ultima-hora/
+          - list [ref=e383]:
+            - listitem [ref=e384]:
+              - article [ref=e385]:
+                - figure [ref=e386]:
+                  - link [ref=e387] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/culturas/javier-bardem-gustado-madre-visto-haciendo-teatro-20261117205047-ntrc.html
+                    - 'img "Javier Bardem: «Me hubiera gustado que mi madre me hubiera visto haciendo teatro»" [ref=e388]'
+                - generic [ref=e389]:
+                  - paragraph [ref=e390]:
+                    - link "Hace una hora" [ref=e391] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/culturas/javier-bardem-gustado-madre-visto-haciendo-teatro-20261117205047-ntrc.html#vtm_modulosEngag=ultimahora:portada:noticia:1
+                  - paragraph [ref=e392]:
+                    - 'link "Javier Bardem: «Me hubiera gustado que mi madre me hubiera visto haciendo teatro»" [ref=e393] [cursor=pointer]':
+                      - /url: https://www.elcorreo.com/culturas/javier-bardem-gustado-madre-visto-haciendo-teatro-20261117205047-ntrc.html#vtm_modulosEngag=ultimahora:portada:noticia:1
+            - listitem [ref=e394]:
+              - generic [ref=e396]:
+                - paragraph [ref=e397]:
+                  - link "20:31 h." [ref=e398] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/sociedad/confiesa-haber-acuchillado-companero-piso-cuello-recoger-20261117203144-ntrc.html#vtm_modulosEngag=ultimahora:portada:noticia:2
+                - paragraph [ref=e399]:
+                  - link "Confiesa haber acuchillado a su compañero de piso en el cuello por no recoger los platos" [ref=e400] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/sociedad/confiesa-haber-acuchillado-companero-piso-cuello-recoger-20261117203144-ntrc.html#vtm_modulosEngag=ultimahora:portada:noticia:2
+            - listitem [ref=e401]:
+              - generic [ref=e403]:
+                - paragraph [ref=e404]:
+                  - link "20:09 h." [ref=e405] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/gente-estilo/david-bisbal-despide-perra-nala-visto-crecer-20261117200932-nt.html#vtm_modulosEngag=ultimahora:portada:noticia:3
+                - paragraph [ref=e406]:
+                  - 'link "David Bisbal se despide de su perra Nala: «Ha visto crecer a mis hijos, jugar, correr, abrazarla…»" [ref=e407] [cursor=pointer]':
+                    - /url: https://www.elcorreo.com/gente-estilo/david-bisbal-despide-perra-nala-visto-crecer-20261117200932-nt.html#vtm_modulosEngag=ultimahora:portada:noticia:3
+            - listitem [ref=e408]:
+              - generic [ref=e410]:
+                - paragraph [ref=e411]:
+                  - link "20:06 h." [ref=e412] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/bizkaia/duranguesado/granja-disfrutar-familia-20261117200645-nt.html#vtm_modulosEngag=ultimahora:portada:noticia:4
+                - paragraph [ref=e413]:
+                  - link "Una granja para disfrutar en familia" [ref=e414] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/bizkaia/duranguesado/granja-disfrutar-familia-20261117200645-nt.html#vtm_modulosEngag=ultimahora:portada:noticia:4
+          - link [ref=e416] [cursor=pointer]:
+            - /url: /ultima-hora/
+        - article [ref=e423]:
+          - figure [ref=e424]:
+            - link [ref=e426] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/content-local/zorrozaurre-homes-ii-ultimas-viviendas-disponibles-con-vistas-a-la-ria-en-el-nuevo-corazon-urbano-de-bilbao/
+              - 'img "Zorrozaurre Homes II: últimas viviendas disponibles con vistas a la ría en Bilbao" [ref=e427]'
+          - paragraph [ref=e429]:
+            - 'link "Zorrozaurre Homes II: últimas viviendas disponibles con vistas a la ría en Bilbao" [ref=e430] [cursor=pointer]':
+              - /url: https://www.elcorreo.com/content-local/zorrozaurre-homes-ii-ultimas-viviendas-disponibles-con-vistas-a-la-ria-en-el-nuevo-corazon-urbano-de-bilbao/
+    - generic [ref=e439]:
+      - article [ref=e441]:
+        - figure [ref=e442]:
+          - link [ref=e443] [cursor=pointer]:
+            - /url: /culturas/javier-bardem-gustado-madre-visto-haciendo-teatro-20261117205047-ntrc.html
+            - img "Ben Temple, Alicia Borrachero, Juan Carlos Corazza, Javier Bardem, Manuela Velasco y Rafa Castejón." [ref=e444]
+        - generic [ref=e445]:
+          - heading [level=2] [ref=e446]:
+            - 'link "Javier Bardem: «Me hubiera gustado que mi madre me hubiera visto haciendo teatro»" [ref=e447] [cursor=pointer]':
+              - /url: /culturas/javier-bardem-gustado-madre-visto-haciendo-teatro-20261117205047-ntrc.html
+          - paragraph [ref=e448]:
+            - link "Iker Cortés" [ref=e450] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/autor/iker-cortes-110.html
+            - text: Madrid
+      - article [ref=e452]:
+        - generic [ref=e453]:
+          - heading [level=2] [ref=e454]:
+            - link "Un técnico denuncia ante la juez de Adamuz que Adif instaló balasto defectuoso y pide ser testigo protegido" [ref=e455] [cursor=pointer]:
+              - /url: /politica/tecnico-denuncia-ante-juez-adamuz-adif-instalo-20261117095137-ntrc.html
+          - paragraph [ref=e456]: El antiguo trabajador de una cantera asegura que la piedra incumplía las exigencias técnicas porque se partía bajo presión
+          - paragraph [ref=e457]:
+            - generic [ref=e458]:
+              - link "Melchor Sáiz-Pardo y" [ref=e459] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/melchor-saiz-pardo-136.html
+              - link "Javier Arias Lomo" [ref=e460] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+      - article [ref=e466]:
+        - figure [ref=e467]:
+          - link [ref=e468] [cursor=pointer]:
+            - /url: /politica/muere-enrique-lemus-fundador-nucleo-nacional-20261117192331-ntrc.html
+            - img "Enrique Lemus, en Gijón." [ref=e469]
+        - generic [ref=e470]:
+          - heading [level=2] [ref=e471]:
+            - link "Muere Enrique Lemus, fundador e ideólogo de Núcleo Nacional" [ref=e472] [cursor=pointer]:
+              - /url: /politica/muere-enrique-lemus-fundador-nucleo-nacional-20261117192331-ntrc.html
+          - paragraph [ref=e473]: M. E. G.
+    - generic [ref=e478]:
+      - paragraph [ref=e482]:
+        - link "Vivir & Tendencias" [ref=e483] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/vivir/
+      - generic [ref=e484]:
+        - article [ref=e486]:
+          - figure "Pecos." [ref=e487]:
+            - link [ref=e488] [cursor=pointer]:
+              - /url: /culturas/musica/pecos-diran-adios-bilbao-miribilla-octubre-2027-20261117174058-nt.html
+              - img "Pecos." [ref=e489]
+            - generic [aria-hidden] [ref=e490]: Pecos.
+          - generic [ref=e491]:
+            - heading [level=2] [ref=e492]:
+              - link "Los Pecos anuncian su adiós definitivo con una gira que incluirá concierto en Bilbao" [ref=e493] [cursor=pointer]:
+                - /url: /culturas/musica/pecos-diran-adios-bilbao-miribilla-octubre-2027-20261117174058-nt.html
+            - paragraph [ref=e494]: El dúo regresará al Bilbao Arena, donde actuó en mayo de 2025, para ofrecer 'Concierto para una despedida'
+            - paragraph [ref=e495]:
+              - link "Isabel Urrutia Cabrera" [ref=e497] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/isabel-urrutia-cabrera-933.html
+        - generic [ref=e499]:
+          - article [ref=e501]:
+            - generic [ref=e502]:
+              - heading [level=2] [ref=e503]:
+                - link "Cuatro recetas virales a examen... ¿merecen la pena?" [ref=e504] [cursor=pointer]:
+                  - /url: /vivir/habitos/cuatro-recetas-virales-examen-merecen-pena-20261118194805-ntrc.html
+              - paragraph [ref=e505]: Del queso cottage al cuscús. Analizamos cuatro platos que triunfan en Instagram y TikTok para ver si está justificada su fama
+              - paragraph [ref=e506]:
+                - link "Silvia Osorio" [ref=e508] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/silvia-osorio-3311.html
+          - article [ref=e510]:
+            - generic [ref=e511]:
+              - paragraph [ref=e512]: Jantour | Restaurantes
+              - heading [level=2] [ref=e513]:
+                - link "El rincón de Asturias que esconde la mejor fabada" [ref=e514] [cursor=pointer]:
+                  - /url: /jantour/restaurantes/esther-manzano-maravillosa-fabada-20261114192634-nt.html
+              - paragraph [ref=e515]: Los Manzano son hosteleros de raza y mamaron el oficio desde la cuna, trasteando en el fogón de casa, aprendiendo el valor de la hospitalidad
+              - paragraph [ref=e516]:
+                - link "David De Jorge" [ref=e518] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/david-de-jorge-2738.html
+        - article [ref=e521]:
+          - figure [ref=e522]:
+            - link [ref=e523] [cursor=pointer]:
+              - /url: /culturas/libros/aventura-madrilena-salido-bien-escrito-libro-20261116001900-nt.html
+              - img "MIguel Aizpuru posa con el libro en su mesa de la redacción de EL CORREO:" [ref=e524]
+          - generic [ref=e525]:
+            - paragraph [ref=e526]: Miguel Aizpuru | Periodista y músico
+            - heading [level=2] [ref=e527]:
+              - link "«Malasaña es un parque temático para nostálgicos»" [ref=e528] [cursor=pointer]:
+                - /url: /culturas/libros/aventura-madrilena-salido-bien-escrito-libro-20261116001900-nt.html
+            - paragraph [ref=e529]: En 'Mapa sentimental de Madrid', el redactor de Cultura de EL CORREO explica su fascinación por esta ciudad combinando historia, política, pintura, arquitectura, música y aventuras personales
+            - paragraph [ref=e530]:
+              - link "Isabel Ibáñez" [ref=e532] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/isabel-ibanez-171.html
+    - article [ref=e540]:
+      - figure [ref=e541]:
+        - link [ref=e542] [cursor=pointer]:
+          - /url: /xlsemanal/firmas/isabel-coixet/mas-madera-20261109114648-ntrc.html
+          - img "Más madera" [ref=e543]
+      - generic [ref=e544]:
+        - link [ref=e546] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/xlsemanal
+          - img "Logo XL Semanal" [ref=e547]
+        - paragraph [ref=e548]: Mi hermosa lavandería
+        - heading [level=2] [ref=e549]:
+          - link "Más madera" [ref=e550] [cursor=pointer]:
+            - /url: /xlsemanal/firmas/isabel-coixet/mas-madera-20261109114648-ntrc.html
+        - paragraph [ref=e551]: «¿A quién beneficia lo ocurrido? A quien quiere que tengamos miedo y pidamos más policía, más control, más madera. Beneficia a los que viven de anunciar que todo se hunde».
+        - paragraph [ref=e552]:
+          - link "Isabel Coixet" [ref=e554] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/xlsemanal/autor/isabel-coixet-4973/
+        - figure [ref=e556]:
+          - link [ref=e557] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/autor/isabel-coixet-4973.html
+            - img "Isabel Coixet" [ref=e558]
+    - link [ref=e566] [cursor=pointer]:
+      - /url: /terrenomental/
+      - img "icon" [ref=e567]
+    - generic [ref=e590]:
+      - generic [ref=e592]:
+        - article [ref=e594]:
+          - figure [ref=e595]:
+            - link [ref=e596] [cursor=pointer]:
+              - /url: /bizkaia/dificil-tarea-cenar-aeropuerto-bilbao-euros-dan-20261117102739-nt.html
+              - img "La difícil tarea de cenar «algo» en el aeropuerto de Bilbao con los 6 euros que dan las aerolíneas" [ref=e597]
+          - generic [ref=e598]:
+            - heading [level=2] [ref=e599]:
+              - link "La difícil tarea de cenar «algo» en el aeropuerto de Bilbao con los 6 euros que dan las aerolíneas" [ref=e600] [cursor=pointer]:
+                - /url: /bizkaia/dificil-tarea-cenar-aeropuerto-bilbao-euros-dan-20261117102739-nt.html
+            - paragraph [ref=e601]:
+              - link "Josu García" [ref=e603] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/josu-garcia-355.html
+          - list [ref=e605]:
+            - listitem [ref=e606]:
+              - link "Medio millar de pasajeros duermen en Loiu tras cancelarse más de una decena de vuelos por el viento" [ref=e607] [cursor=pointer]:
+                - /url: /bizkaia/medio-millar-pasajeros-duermen-aeropuerto-loiu-tras-20261117072359-nt.html
+        - article [ref=e609]:
+          - figure [ref=e610]:
+            - link [ref=e611] [cursor=pointer]:
+              - /url: /economia/jensen-huang-abre-puerta-volver-nvidia-junta-20261117174659-ntrc.html
+              - 'img "Jensen Huang abre la puerta a volver a Nvidia: «Si la junta decide que es lo mejor, será un honor»" [ref=e612]'
+          - generic [ref=e613]:
+            - heading [level=2] [ref=e614]:
+              - 'link "Jensen Huang abre la puerta a volver a Nvidia: «Si la junta decide que es lo mejor, será un honor»" [ref=e615] [cursor=pointer]':
+                - /url: /economia/jensen-huang-abre-puerta-volver-nvidia-junta-20261117174659-ntrc.html
+            - paragraph [ref=e616]: T. Nieva
+        - article [ref=e618]:
+          - figure [ref=e619]:
+            - link [ref=e620] [cursor=pointer]:
+              - /url: /bizkaia/vigilantes-metro-denuncian-cuatro-agresiones-fin-semana-20261117104842-nt.html
+              - img "Los vigilantes del metro denuncian cuatro agresiones este fin de semana y preparan una huelga para el mes que viene" [ref=e621]
+          - generic [ref=e622]:
+            - heading [level=2] [ref=e623]:
+              - link "Los vigilantes del metro denuncian cuatro agresiones este fin de semana y preparan una huelga para el mes que viene" [ref=e624] [cursor=pointer]:
+                - /url: /bizkaia/vigilantes-metro-denuncian-cuatro-agresiones-fin-semana-20261117104842-nt.html
+            - paragraph [ref=e625]: Un individuo al que acusan de narcotráfico golpeó a tres profesionales en la estación de Barakaldo el domingo por la mañana
+            - paragraph [ref=e626]:
+              - link "Josu García" [ref=e628] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/josu-garcia-355.html
+        - article [ref=e630]:
+          - figure "(Reuters)" [ref=e631]:
+            - link [ref=e632] [cursor=pointer]:
+              - /url: /economia/millones-documentos-relacionan-deutsche-bank-operaciones-fradulentas-20261117181422-ntrc.html
+              - img "Millones de documentos relacionan a Deutsche Bank con fraudes de oligarcas rusos o Jeffrey Epstein" [ref=e633]
+            - generic [aria-hidden] [ref=e634]: (Reuters)
+          - generic [ref=e635]:
+            - heading [level=2] [ref=e636]:
+              - link "Millones de documentos relacionan a Deutsche Bank con fraudes de oligarcas rusos o Jeffrey Epstein" [ref=e637] [cursor=pointer]:
+                - /url: /economia/millones-documentos-relacionan-deutsche-bank-operaciones-fradulentas-20261117181422-ntrc.html
+            - paragraph [ref=e638]:
+              - link "Rosalía Sánchez" [ref=e640] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/rosalia-sanchez-7477.html
+        - article [ref=e642]:
+          - figure "La ciudadanía de Basauri optó por crear una gran zona verde en el antiguo parque de Pozokoetxe. (I. Agiriano)" [ref=e643]:
+            - link [ref=e644] [cursor=pointer]:
+              - /url: /bizkaia/nervion/denuncian-ayuntamiento-basauri-varias-irregularidades-urbanisticas-20261116200351-nt.html
+              - img "La ciudadanía de Basauri optó por crear una gran zona verde en el antiguo parque de Pozokoetxe." [ref=e645]
+            - generic [aria-hidden] [ref=e646]: La ciudadanía de Basauri optó por crear una gran zona verde en el antiguo parque de Pozokoetxe. (I. Agiriano)
+          - generic [ref=e647]:
+            - heading [level=2] [ref=e648]:
+              - link "Denuncian al fiscal irregularidades en el bloque de pisos donde ha comprado el alcalde de Basauri" [ref=e649] [cursor=pointer]:
+                - /url: /bizkaia/nervion/denuncian-ayuntamiento-basauri-varias-irregularidades-urbanisticas-20261116200351-nt.html
+            - paragraph [ref=e650]:
+              - link "Iñigo Agiriano" [ref=e652] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/inigo-agiriano-6982.html
+              - text: Basauri
+        - article [ref=e654]:
+          - figure "Imagen de uno de los juegos de joyas encontrados en la caja fuerte de Zapatero. (R.C.)" [ref=e655]:
+            - link [ref=e656] [cursor=pointer]:
+              - /url: /politica/zapatero-exige-someter-joyas-prueba-rayos-cuestionar-20261117123511-ntrc.html
+              - img "Imagen de uno de los juegos de joyas encontrados en la caja fuerte de Zapatero" [ref=e657]
+            - generic [aria-hidden] [ref=e658]: Imagen de uno de los juegos de joyas encontrados en la caja fuerte de Zapatero. (R.C.)
+          - generic [ref=e659]:
+            - heading [level=2] [ref=e660]:
+              - link "Zapatero exige ahora someter sus joyas a una prueba de rayos X para cuestionar la tasación de un millón de euros" [ref=e661] [cursor=pointer]:
+                - /url: /politica/zapatero-exige-someter-joyas-prueba-rayos-cuestionar-20261117123511-ntrc.html
+            - paragraph [ref=e662]:
+              - generic [ref=e663]:
+                - link "Melchor Sáiz-Pardo y" [ref=e664] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/melchor-saiz-pardo-136.html
+                - link "Javier Arias Lomo" [ref=e665] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+      - generic [ref=e670]:
+        - link "Opinión" [ref=e674] [cursor=pointer]:
+          - /url: /opinion/
+        - list [ref=e678]:
+          - listitem [ref=e679]:
+            - generic [ref=e680]:
+              - figure [ref=e681]:
+                - link [ref=e682] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/pablo-martinez-zarracina-155.html
+                  - img "Vuelve, Hang" [ref=e683]
+              - generic [ref=e684]:
+                - paragraph [ref=e685]: Furgón de cola
+                - heading [level=2] [ref=e686]:
+                  - link "Vuelve, Hang" [ref=e687] [cursor=pointer]:
+                    - /url: /opinion/pablo-martinez-zarracina-vuelve-hang-20261117000110-nt.html
+                - paragraph [ref=e688]: Pablo Martínez Zarracina
+          - listitem [ref=e689]:
+            - generic [ref=e690]:
+              - figure [ref=e691]:
+                - link [ref=e692] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/editorial-5759.html
+                  - img "Grietas en el peor momento" [ref=e693]
+              - generic [ref=e694]:
+                - heading [level=2] [ref=e695]:
+                  - link "Grietas en el peor momento" [ref=e696] [cursor=pointer]:
+                    - /url: /opinion/editoriales/editorial-grietas-peor-momento-20261117000139-nt.html
+                - paragraph [ref=e697]: Editorial
+          - listitem [ref=e698]:
+            - generic [ref=e699]:
+              - figure [ref=e700]:
+                - link [ref=e701] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/tonia-etxarri-944.html
+                  - img "Banderas de conveniencia" [ref=e702]
+              - generic [ref=e703]:
+                - heading [level=2] [ref=e704]:
+                  - link "Banderas de conveniencia" [ref=e705] [cursor=pointer]:
+                    - /url: /opinion/tonia-etxarri-banderas-conveniencia-20261116000120-nt.html
+                - paragraph [ref=e706]: Tonia Etxarri
+          - listitem [ref=e707]:
+            - generic [ref=e708]:
+              - figure [ref=e709]:
+                - link [ref=e710] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/lourdes-perez-564.html
+                  - img "El fascismo son los otros" [ref=e711]
+              - generic [ref=e712]:
+                - paragraph [ref=e713]: Análisis
+                - heading [level=2] [ref=e714]:
+                  - link "El fascismo son los otros" [ref=e715] [cursor=pointer]:
+                    - /url: /elecciones/generales/fascismo-20261116202833-ntrc.html
+                - paragraph [ref=e716]: Lourdes Pérez
+          - listitem [ref=e717]:
+            - generic [ref=e718]:
+              - figure [ref=e719]:
+                - link [ref=e720] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/mikel-mancisidor-1743.html
+                  - img "Defensorías para la democracia" [ref=e721]
+              - generic [ref=e722]:
+                - heading [level=2] [ref=e723]:
+                  - link "Defensorías para la democracia" [ref=e724] [cursor=pointer]:
+                    - /url: /opinion/tribunas/mikel-mancisidor-defensorias-democracia-20261117000125-nt.html
+                - paragraph [ref=e725]: Mikel Mancisidor
+          - listitem [ref=e726]:
+            - generic [ref=e727]:
+              - figure [ref=e728]:
+                - link [ref=e729] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/enrique-portocarrero-970.html
+                  - img "Un título favorito" [ref=e730]
+              - generic [ref=e731]:
+                - heading [level=2] [ref=e732]:
+                  - link "Un título favorito" [ref=e733] [cursor=pointer]:
+                    - /url: /culturas/musica/titulo-favorito-20261116171411-nt.html
+                - paragraph [ref=e734]: Enrique Portocarrero
+    - generic [ref=e743]:
+      - article [ref=e745]:
+        - figure [ref=e746]:
+          - link [ref=e747] [cursor=pointer]:
+            - /url: /gente-estilo/frase-portavoz-pp-congreso-acabo-convertida-himno-20261117180346-nt.html
+            - img "Jorge Javier ha publicado un vídeo al ritmo de esta canción." [ref=e748]
+        - generic [ref=e749]:
+          - heading [level=2] [ref=e750]:
+            - link "Cómo una frase de la portavoz del PP en el Congreso acabó convertida en el himno viral del PSOE para el 29-N" [ref=e751] [cursor=pointer]:
+              - /url: /gente-estilo/frase-portavoz-pp-congreso-acabo-convertida-himno-20261117180346-nt.html
+          - paragraph [ref=e752]:
+            - link "Bruno Vergara" [ref=e754] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/autor/bruno-vergara-76.html
+      - article [ref=e756]:
+        - figure [ref=e757]:
+          - link [ref=e758] [cursor=pointer]:
+            - /url: /sociedad/confiesa-haber-acuchillado-companero-piso-cuello-recoger-20261117203144-ntrc.html
+            - img "El condenado por intentar matar a su compañero de piso asestándole varias cuchilladas, algunas en el cuello." [ref=e759]
+        - generic [ref=e760]:
+          - heading [level=2] [ref=e761]:
+            - link "Confiesa haber acuchillado a su compañero de piso en el cuello por no recoger los platos" [ref=e762] [cursor=pointer]:
+              - /url: /sociedad/confiesa-haber-acuchillado-companero-piso-cuello-recoger-20261117203144-ntrc.html
+          - paragraph [ref=e763]: Ignacio Cabanes Valencia
+      - article [ref=e765]:
+        - figure [ref=e766]:
+          - link [ref=e767] [cursor=pointer]:
+            - /url: /gente-estilo/brad-pitt-enterarse-noticia-sobre-nuevo-james-20261117192723-nt.html
+            - 'img "Brad Pitt al enterarse de la noticia sobre el nuevo James Bond: «¡Apuntadme para el papel!»" [ref=e768]'
+        - generic [ref=e769]:
+          - heading [level=2] [ref=e770]:
+            - 'link "Brad Pitt al enterarse de la noticia sobre el nuevo James Bond: «¡Apuntadme para el papel!»" [ref=e771] [cursor=pointer]':
+              - /url: /gente-estilo/brad-pitt-enterarse-noticia-sobre-nuevo-james-20261117192723-nt.html
+          - paragraph [ref=e772]: Arrieta Saldaña Bilbao
+      - article [ref=e774]:
+        - figure [ref=e775]:
+          - link [ref=e776] [cursor=pointer]:
+            - /url: /zurekin/durangoko-azokak-1098-nobedade-eta-311-ekitaldi-20261117133210-nt.html
+            - img "Aurkezpena astearte honetan egin dute Durangoko Musika Eskolan." [ref=e777]
+        - generic [ref=e778]:
+          - heading [level=2] [ref=e779]:
+            - link "Durangoko Azokak 1.098 nobedade eta 311 ekitaldi prestatu ditu 61. ediziorako" [ref=e780] [cursor=pointer]:
+              - /url: /zurekin/durangoko-azokak-1098-nobedade-eta-311-ekitaldi-20261117133210-nt.html
+          - paragraph [ref=e781]:
+            - link "Jan Echevarría" [ref=e783] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/autor/jan-echevarria-162.html
+    - generic [ref=e786]:
+      - img "Imagen SVG AÑADIDA" [ref=e791]
+      - generic [ref=e792]:
+        - article [ref=e794]:
+          - figure [ref=e795]:
+            - link [ref=e796] [cursor=pointer]:
+              - /url: /politica/pnv-ofrece-voto-refugio-zafarse-esquema-bloques-20261117200641-nt.html
+              - img "El PNV se ofrece como «voto refugio» para zafarse del «esquema de bloques»" [ref=e797]
+          - generic [ref=e798]:
+            - heading [level=2] [ref=e799]:
+              - link "El PNV se ofrece como «voto refugio» para zafarse del «esquema de bloques»" [ref=e800] [cursor=pointer]:
+                - /url: /politica/pnv-ofrece-voto-refugio-zafarse-esquema-bloques-20261117200641-nt.html
+            - paragraph [ref=e801]:
+              - link "Xabier Garmendia" [ref=e803] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/xabier-garmendia-3191.html
+        - article [ref=e805]:
+          - figure [ref=e806]:
+            - link [ref=e807] [cursor=pointer]:
+              - /url: /politica/feijoo-pide-bilbao-voto-prestado-desencantados-pnv-20261117143227-nt.html
+              - img "Alberto Núñez Feijóo, junto a dirigentes del PP vasco, en un acto este martes en el Palacio Euskalduna de Bilbao." [ref=e808]
+          - generic [ref=e809]:
+            - heading [level=2] [ref=e810]:
+              - link "Feijóo pide en Bilbao el «voto prestado» a los «desencantados» de PNV y PSE" [ref=e811] [cursor=pointer]:
+                - /url: /politica/feijoo-pide-bilbao-voto-prestado-desencantados-pnv-20261117143227-nt.html
+            - paragraph [ref=e812]:
+              - link "Xabier Garmendia" [ref=e814] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/xabier-garmendia-3191.html
+        - article [ref=e816]:
+          - figure [ref=e817]:
+            - link [ref=e818] [cursor=pointer]:
+              - /url: /elecciones/generales/podemos-propone-penas-carcel-empresarios-compensen-horas-20261117143703-ntrc.html
+              - img "La candidata de Podemos, Irene Montero" [ref=e819]
+          - generic [ref=e820]:
+            - heading [level=2] [ref=e821]:
+              - link "Podemos propone penas de cárcel para los empresarios que no compensen las horas extra" [ref=e822] [cursor=pointer]:
+                - /url: /elecciones/generales/podemos-propone-penas-carcel-empresarios-compensen-horas-20261117143703-ntrc.html
+            - paragraph [ref=e823]:
+              - link "Almudena Santos" [ref=e825] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/almudena-santos-6599.html
+        - article [ref=e827]:
+          - figure [ref=e828]:
+            - link [ref=e829] [cursor=pointer]:
+              - /url: /elecciones/generales/colau-quiere-reformar-estatuto-trabajadores-salarios-suban-20261117110156-ntrc.html
+              - img "La candidata del Frente Amplio, Ada Colau" [ref=e830]
+          - generic [ref=e831]:
+            - heading [level=2] [ref=e832]:
+              - link "Colau quiere reformar el estatuto de los trabajadores para que los salarios suban conforme el IPC" [ref=e833] [cursor=pointer]:
+                - /url: /elecciones/generales/colau-quiere-reformar-estatuto-trabajadores-salarios-suban-20261117110156-ntrc.html
+            - paragraph [ref=e834]:
+              - link "Almudena Santos" [ref=e836] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/almudena-santos-6599.html
+    - generic [ref=e839]:
+      - link [ref=e844] [cursor=pointer]:
+        - /url: https://www.elcorreo.com/familias-bbk-family/
+        - img "Imagen SVG AÑADIDA" [ref=e845]
+      - article [ref=e846]:
+        - figure [ref=e847]:
+          - link "Porque las emociones no se eligen, aparecen" [ref=e848] [cursor=pointer]:
+            - /url: https://www.youtube.com/watch?v=urxJGe89pWo
+            - img "Porque las emociones no se eligen, aparecen" [ref=e849]
+            - paragraph [ref=e851]
+        - generic [ref=e858]:
+          - paragraph [ref=e859]: BBK Familiak
+          - heading [level=2] [ref=e860]:
+            - link "Porque las emociones no se eligen, aparecen" [ref=e861] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=urxJGe89pWo
+          - paragraph [ref=e862]: Sandra Martín, experta en educación, nos muestra las herramientas que ayudan a identificar lo que sienten las criaturas, cómo descubrir qué necesitan y poder ayudarles a expresar sus emociones.
+          - list [ref=e864]:
+            - listitem [ref=e865]:
+              - link "BBK Klima ha dedicado dos fines de semana a Asteklima 2026 con propuestas inmersivas" [ref=e866] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/content-local/bbk-klima-dedicara-dos-fines-de-semana-a-asteklima-2026-con-propuestas-inmersivas/
+    - generic [ref=e871]:
+      - link [ref=e876] [cursor=pointer]:
+        - /url: https://www.elcorreo.com/talento-negocios/
+        - img "Imagen SVG AÑADIDA" [ref=e877]
+      - generic [ref=e878]:
+        - article [ref=e880]:
+          - figure [ref=e881]:
+            - link [ref=e882] [cursor=pointer]:
+              - /url: /talento-negocios/capital-humano/dos-bilbainas-pilotan-ia-bbva-20261117002848-nt.html
+              - img "Nagore Bilbao (izq.) y Ziortza Sulibarria (der.) en la sede de BBVA de Gran Vía" [ref=e883]
+          - generic [ref=e884]:
+            - paragraph [ref=e885]: Capital Humano
+            - heading [level=2] [ref=e886]:
+              - link "Así son las dos amigas bilbaínas que pilotan la IA en BBVA y hacen alpargatas en su tiempo libre" [ref=e887] [cursor=pointer]:
+                - /url: /talento-negocios/capital-humano/dos-bilbainas-pilotan-ia-bbva-20261117002848-nt.html
+            - paragraph [ref=e888]: Nagore Bilbao y Ziortza Sulibarria lideran el nuevo centro de transformación del banco que reúne a más de 150 especialistas
+            - paragraph [ref=e889]: Amaia Fano
+        - article [ref=e891]:
+          - generic [ref=e892]:
+            - heading [level=2] [ref=e893]:
+              - link "Viajar miles de kilómetros para explicar a un cliente qué hacer con una lata de atún" [ref=e894] [cursor=pointer]:
+                - /url: /talento-negocios/viajar-miles-kilometros-explicar-cliente-lata-atun-20261117002858-nt.html
+            - paragraph [ref=e895]: Las pymes que quieren vender en el exterior se enfrentan a innumerables barreras legislativas, económicas y culturales
+            - paragraph [ref=e896]:
+              - link "Jorge Murcia" [ref=e898] [cursor=pointer]:
+                - /url: https://www.elcorreo.com/autor/jorge-murcia-957.html
+        - article [ref=e900]:
+          - generic [ref=e901]:
+            - heading [level=2] [ref=e902]:
+              - link "Kutxabank lanza Kanpus, una plataforma para acercar las finanzas y el mundo empresarial a los universitarios" [ref=e903] [cursor=pointer]:
+                - /url: /talento-negocios/kutxabank-lanza-kanpus-plataforma-acercar-finanzas-mundo-20261117110247-nt.html
+            - paragraph [ref=e904]: El proyecto implica a cuatro universidades y más de cien profesionales del banco
+            - paragraph [ref=e905]: T. N.
+    - generic [ref=e908]:
+      - paragraph [ref=e912]:
+        - link "Bizkaia" [ref=e913] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/bizkaia/
+      - generic [ref=e916]:
+        - generic [ref=e918]:
+          - article [ref=e920]:
+            - figure "Árbol caído sobre un parque infantil en La Peña. (E. C.)" [ref=e921]:
+              - link "Árbol caído sobre un parque infantil en La Peña." [ref=e922] [cursor=pointer]:
+                - /url: /bizkaia/medio-millar-pasajeros-duermen-aeropuerto-loiu-tras-20261117072359-nt.html
+                - img "Árbol caído sobre un parque infantil en La Peña." [ref=e923]
+                - paragraph [ref=e925]
+              - generic [aria-hidden] [ref=e932]: Árbol caído sobre un parque infantil en La Peña. (E. C.)
+            - generic [ref=e933]:
+              - heading [level=2] [ref=e934]:
+                - link "Medio millar de pasajeros duermen en el aeropuerto de Loiu tras cancelarse más de una decena de vuelos por el viento" [ref=e935] [cursor=pointer]:
+                  - /url: /bizkaia/medio-millar-pasajeros-duermen-aeropuerto-loiu-tras-20261117072359-nt.html
+              - paragraph [ref=e936]: Las fuertes rachas han superado los 120 kilómetros por hora provocando la caída árboles y desperfectos en vallas y carteles publicitarios
+              - paragraph [ref=e937]:
+                - generic [ref=e938]:
+                  - link "Gabriel Cuesta y" [ref=e939] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/gabriel-cuesta-2310.html
+                  - link "Josu García" [ref=e940] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/josu-garcia-355.html
+              - list [ref=e942]:
+                - listitem [ref=e943]:
+                  - link "La difícil tarea de cenar «algo» en el aeropuerto de Bilbao con los 6 euros que dan las aerolíneas" [ref=e944] [cursor=pointer]:
+                    - /url: /bizkaia/dificil-tarea-cenar-aeropuerto-bilbao-euros-dan-20261117102739-nt.html
+                - listitem [ref=e945]:
+                  - link "Varias placas de un centro cultural de Barakaldo vuelan por los aires a causa del viento" [ref=e946] [cursor=pointer]:
+                    - /url: /bizkaia/margen-izquierda/varias-placas-centro-cultural-barakaldo-vuelan-aires-20261117101435-nt.html
+          - article [ref=e948]:
+            - generic [ref=e949]:
+              - heading [level=2] [ref=e950]:
+                - link "Piden 22 años para el joven acusado de asesinar con saña a un hombre a pedradas en Barakaldo" [ref=e951] [cursor=pointer]:
+                  - /url: /bizkaia/piden-anos-joven-acusado-matar-techo-pedradas-20261116005950-nt.html
+              - paragraph [ref=e952]: La Fiscalía le reconoce un atenuante por anomalía psíquica, pero no se le considera reincidente pese a haber matado a otro hombre
+              - paragraph [ref=e953]:
+                - link "Ainhoa de las Heras" [ref=e955] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/ainhoa-de-las-heras-659.html
+        - generic [ref=e957]:
+          - article [ref=e959]:
+            - figure [ref=e960]:
+              - link [ref=e961] [cursor=pointer]:
+                - /url: /bizkaia/margen-izquierda/susto-guenes-mochila-sospechosa-abandonada-lado-estacion-20261117113318-nt.html
+                - img "Imagen del carro y la maleta en la acera." [ref=e962]
+            - generic [ref=e963]:
+              - heading [level=2] [ref=e964]:
+                - link "Susto en Güeñes por una mochila sospechosa abandonada al lado de una estación de tren" [ref=e965] [cursor=pointer]:
+                  - /url: /bizkaia/margen-izquierda/susto-guenes-mochila-sospechosa-abandonada-lado-estacion-20261117113318-nt.html
+              - paragraph [ref=e966]:
+                - link "Laura González" [ref=e968] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/laura-gonzalez-2295.html
+                - text: Güeñes
+          - article [ref=e970]:
+            - figure [ref=e971]:
+              - link [ref=e972] [cursor=pointer]:
+                - /url: /bizkaia/arrantzales-vascos-lideran-cantabrico-pesca-bonito-norte-20261117144730-nt.html
+                - img "La flota vasca captura el bonito del norte de manera artesanal para garantizar su calidad en la venta y posterior comercialización." [ref=e973]
+            - generic [ref=e974]:
+              - heading [level=2] [ref=e975]:
+                - link "Los arrantzales vascos lideran en el Cantábrico la pesca del bonito del norte con el 60% de las capturas" [ref=e976] [cursor=pointer]:
+                  - /url: /bizkaia/arrantzales-vascos-lideran-cantabrico-pesca-bonito-norte-20261117144730-nt.html
+              - paragraph [ref=e977]: Han desembarcado 10,7 millones de kilos, que se han cotizado a un precio medio de 3,40 euros
+              - paragraph [ref=e978]:
+                - link "Mirari Artime" [ref=e980] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/mirari-artime-5793.html
+    - generic [ref=e987]:
+      - complementary [ref=e989]:
+        - generic [ref=e990]:
+          - article [ref=e991]:
+            - figure [ref=e992]:
+              - link [ref=e993] [cursor=pointer]:
+                - /url: /gente-estilo/david-bisbal-despide-perra-nala-visto-crecer-20261117200932-nt.html
+                - 'img "David Bisbal se despide de su perra Nala: «Ha visto crecer a mis hijos, jugar, correr, abrazarla…»" [ref=e994]'
+            - generic [ref=e995]:
+              - heading [level=2] [ref=e996]:
+                - 'link "David Bisbal se despide de su perra Nala: «Ha visto crecer a mis hijos, jugar, correr, abrazarla…»" [ref=e997] [cursor=pointer]':
+                  - /url: /gente-estilo/david-bisbal-despide-perra-nala-visto-crecer-20261117200932-nt.html
+              - paragraph [ref=e998]: Arrieta Saldaña Bilbao
+          - article [ref=e999]:
+            - figure [ref=e1000]:
+              - link [ref=e1001] [cursor=pointer]:
+                - /url: /deportes/futbol/pique-cree-sancion-partidos-owono-justa-20261117014525-nt.html
+                - img "Fragmento del vídeo de TikTok en el que el exfutbolista da su opinión." [ref=e1002]
+            - generic [ref=e1003]:
+              - heading [level=2] [ref=e1004]:
+                - link "Piqué cree que la sanción de 12 partidos a Owono «no es justa»" [ref=e1005] [cursor=pointer]:
+                  - /url: /deportes/futbol/pique-cree-sancion-partidos-owono-justa-20261117014525-nt.html
+              - paragraph [ref=e1006]:
+                - link "José Domínguez" [ref=e1008] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/jose-dominguez-3269.html
+      - article [ref=e1010]:
+        - figure [ref=e1011]:
+          - link [ref=e1012] [cursor=pointer]:
+            - /url: /culturas/tv/angel-martin-recuerda-hospitalizacion-brote-psicotico-enhorabuena-20261117173254-nt.html
+            - 'img "Ángel Martín recuerda su hospitalización por un brote psicótico: «Le di la enhorabuena a mi pareja porque creía que había creado Wonder Woman»" [ref=e1013]'
+        - generic [ref=e1014]:
+          - heading [level=2] [ref=e1015]:
+            - 'link "Ángel Martín recuerda su hospitalización por un brote psicótico: «Lo que yo viví era la sensación de haber entendido el universo»" [ref=e1016] [cursor=pointer]':
+              - /url: /culturas/tv/angel-martin-recuerda-hospitalizacion-brote-psicotico-enhorabuena-20261117173254-nt.html
+          - paragraph [ref=e1017]: Arrieta Saldaña Bilbao
+      - article [ref=e1019]:
+        - figure [ref=e1020]:
+          - link [ref=e1021] [cursor=pointer]:
+            - /url: /gente-estilo/broncano-contundente-responde-vox-minutos-secuestrados-entrevista-20261117073755-nt.html
+            - img "Broncano, muy contundente, responde a Vox por los «40 minutos secuestrados» de la entrevista a Abascal" [ref=e1022]
+        - generic [ref=e1023]:
+          - heading [level=2] [ref=e1024]:
+            - link "Broncano, muy contundente, responde a Vox por los «40 minutos secuestrados» de Abascal" [ref=e1025] [cursor=pointer]:
+              - /url: /gente-estilo/broncano-contundente-responde-vox-minutos-secuestrados-entrevista-20261117073755-nt.html
+          - paragraph [ref=e1026]:
+            - link "Alain Mateos" [ref=e1028] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/autor/alain-mateos-6643.html
+    - generic [ref=e1033]:
+      - paragraph [ref=e1037]:
+        - link "Economía" [ref=e1038] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/economia/
+      - generic [ref=e1043]:
+        - generic [ref=e1045]:
+          - article [ref=e1047]:
+            - generic [ref=e1048]:
+              - heading [level=2] [ref=e1049]:
+                - link "La subida de 65 euros del salario mínimo llegará íntegra a las nóminas de 2,7 millones de trabajadores desde enero" [ref=e1050] [cursor=pointer]:
+                  - /url: /economia/trabajo/gobierno-eleva-salario-minimo-elimina-retenciones-mensuales-20261117140448-ntrc.html
+              - paragraph [ref=e1051]: El Gobierno modifica el IRPF para eliminar las retenciones mensuales con el fin de que los perceptores no tengan que esperar a la declaración de la renta del año siguiente para recibir la deducción
+              - paragraph [ref=e1052]:
+                - link "Lucía Palacios" [ref=e1054] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/lucia-palacios-111.html
+                - text: Madrid
+          - article [ref=e1056]:
+            - figure [ref=e1057]:
+              - link [ref=e1058] [cursor=pointer]:
+                - /url: /economia/bruselas-apunta-economia-espanola-crecera-previsto-2026-20261117110318-ntrc.html
+                - img "El comisario de Economía, Valdis Dombrovskis." [ref=e1059]
+            - generic [ref=e1060]:
+              - heading [level=2] [ref=e1061]:
+                - link "Bruselas apunta que la economía española crecerá más de lo previsto en 2026, pero sufrirá una inflación elevada" [ref=e1062] [cursor=pointer]:
+                  - /url: /economia/bruselas-apunta-economia-espanola-crecera-previsto-2026-20261117110318-ntrc.html
+              - paragraph [ref=e1063]:
+                - link "Olatz Hernández" [ref=e1065] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/olatz-hernandez-2344.html
+        - generic [ref=e1067]:
+          - article [ref=e1069]:
+            - figure [ref=e1070]:
+              - link [ref=e1071] [cursor=pointer]:
+                - /url: /economia/tubacex-convierte-suministrador-principal-central-nuclear-construye-20261117103724-nt.html
+                - img "Tubacex se convierte en suministrador de la principal central nuclear que construye Reino Unido" [ref=e1072]
+            - generic [ref=e1073]:
+              - heading [level=2] [ref=e1074]:
+                - link "Tubacex se convierte en suministrador de la principal central nuclear que construye Reino Unido" [ref=e1075] [cursor=pointer]:
+                  - /url: /economia/tubacex-convierte-suministrador-principal-central-nuclear-construye-20261117103724-nt.html
+              - paragraph [ref=e1076]: La compañía ha apostado por reforzar su papel en el sector aprovechando el renacer de proyectos en Europa y se ha fijado el objetivo de facturar 250 millones en este negocio en 2030
+              - paragraph [ref=e1077]:
+                - link "Lucas Irigoyen" [ref=e1079] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/lucas-irigoyen-4995.html
+          - article [ref=e1081]:
+            - generic [ref=e1082]:
+              - heading [level=2] [ref=e1083]:
+                - link "Las exportaciones vascas se disparan un 22% gracias al empuje de Mercedes y Petronor" [ref=e1084] [cursor=pointer]:
+                  - /url: /economia/exportaciones-vascas-disparan-gracias-empuje-mercedes-petronor-20261117111833-nt.html
+              - paragraph [ref=e1085]: El superávit comercial acumulado de Euskadi se desploma un 62,6% hasta septiembre, pese al fuerte repunte de los envíos al exterior en el último mes
+              - paragraph [ref=e1086]:
+                - link "Félix Montero" [ref=e1088] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/felix-montero-5726.html
+    - generic [ref=e1096]:
+      - paragraph [ref=e1100]:
+        - link "Política" [ref=e1101] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/politica/
+      - generic [ref=e1106]:
+        - generic [ref=e1108]:
+          - article [ref=e1110]:
+            - generic [ref=e1111]:
+              - heading [level=2] [ref=e1112]:
+                - link "Un nuevo informe de la Policía revela un centenar de conexiones de la seguridad marroquí con los organizadores del asalto a Ceuta" [ref=e1113] [cursor=pointer]:
+                  - /url: /politica/nuevo-informe-policia-revela-centenar-conexiones-seguridad-20261117161151-ntrc.html
+              - paragraph [ref=e1114]: El Cenif descubre hasta 97 vínculos con agentes y mandos del país vecino que debilitan el empeño del CNI y del Gobierno de desvincular a Rabat de la avalancha humana
+              - paragraph [ref=e1115]:
+                - generic [ref=e1116]:
+                  - link "Melchor Sáiz-Pardo y" [ref=e1117] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/melchor-saiz-pardo-136.html
+                  - link "Javier Arias Lomo" [ref=e1118] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+          - article [ref=e1120]:
+            - figure [ref=e1121]:
+              - link [ref=e1122] [cursor=pointer]:
+                - /url: /politica/supremo-dos-dias-interior-acreditar-seguridad-61603-20261117173301-ntrc.html
+                - img "El Supremo da dos días a Interior para acreditar la seguridad de los 61.603 lectores del DNI digital para el 29-N" [ref=e1123]
+            - generic [ref=e1124]:
+              - heading [level=2] [ref=e1125]:
+                - link "El Supremo da dos días a Interior para acreditar la seguridad de los 61.603 lectores del DNI digital para el 29-N" [ref=e1126] [cursor=pointer]:
+                  - /url: /politica/supremo-dos-dias-interior-acreditar-seguridad-61603-20261117173301-ntrc.html
+              - paragraph [ref=e1127]:
+                - link "Javier Arias Lomo" [ref=e1129] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+        - generic [ref=e1131]:
+          - article [ref=e1133]:
+            - figure [ref=e1134]:
+              - link [ref=e1135] [cursor=pointer]:
+                - /url: /elecciones/generales/ine-admite-ante-supremo-35925-nacionalizados-ley-20261117130414-ntrc.html
+                - img "Elecciones en Andalucía, el pasado mayo" [ref=e1136]
+            - generic [ref=e1137]:
+              - heading [level=2] [ref=e1138]:
+                - link "El INE no sabe dónde están 35.925 nacionalizados por la ley de nietos que no figuran en el censo exterior del 29-N" [ref=e1139] [cursor=pointer]:
+                  - /url: /elecciones/generales/ine-admite-ante-supremo-35925-nacionalizados-ley-20261117130414-ntrc.html
+              - paragraph [ref=e1140]: Iustitia Europa denuncia un «escándalo censal» a doce días de las elecciones generales y exige al Gobierno que aclare si esas inscripciones están en el censo de residentes en España
+              - paragraph [ref=e1141]:
+                - generic [ref=e1142]:
+                  - link "Javier Arias Lomo y" [ref=e1143] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+                  - link "Melchor Sáiz-Pardo" [ref=e1144] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/melchor-saiz-pardo-136.html
+          - article [ref=e1146]:
+            - generic [ref=e1147]:
+              - heading [level=2] [ref=e1148]:
+                - link "La ministra de Educación se defiende por alquilar desde 2012 su piso de protección oficial en Toledo" [ref=e1149] [cursor=pointer]:
+                  - /url: /politica/ministra-educacion-defiende-alquilar-2012-piso-proteccion-20261116144912-ntrc.html
+              - paragraph [ref=e1150]: R. C. Madrid
+    - generic [ref=e1156]:
+      - paragraph [ref=e1160]: Te interesa
+      - generic [ref=e1161]:
+        - generic [ref=e1163]:
+          - article [ref=e1165]:
+            - figure [ref=e1166]:
+              - link [ref=e1167] [cursor=pointer]:
+                - /url: https://suplemento.elcorreo.com/infraestructuras-y-construccion/2026/
+                - img "Los principales proyectos de infraestructuras, construcción, transporte, energía y urbanismo en Euskadi" [ref=e1168]
+            - generic [ref=e1169]:
+              - paragraph [ref=e1170]:
+                - link "Infraestructuras y construcción" [ref=e1171] [cursor=pointer]:
+                  - /url: https://suplemento.elcorreo.com/infraestructuras-y-construccion/2026/
+              - heading [level=2] [ref=e1172]:
+                - link "Los principales proyectos de infraestructuras, construcción, transporte, energía y urbanismo en Euskadi" [ref=e1173] [cursor=pointer]:
+                  - /url: https://suplemento.elcorreo.com/infraestructuras-y-construccion/2026/
+          - article [ref=e1175]:
+            - figure [ref=e1176]:
+              - link [ref=e1177] [cursor=pointer]:
+                - /url: https://digitaltek.elcorreo.com/
+                - img "Aldaketa gidatzen, liderando el cambio" [ref=e1178]
+            - generic [ref=e1179]:
+              - paragraph [ref=e1180]:
+                - link "Inscríbete a DigitalTek" [ref=e1181] [cursor=pointer]:
+                  - /url: https://digitaltek.elcorreo.com/
+              - heading [level=2] [ref=e1182]:
+                - link "El mejor punto de encuentro y reconocimiento de la transformación digital de las empresas vascas" [ref=e1183] [cursor=pointer]:
+                  - /url: https://digitaltek.elcorreo.com/
+              - paragraph [ref=e1184]: 23 de noviembre BAT | B Accelerator Tower, Bilbao
+        - generic [ref=e1186]:
+          - article [ref=e1188]:
+            - figure [ref=e1189]:
+              - link [ref=e1190] [cursor=pointer]:
+                - /url: https://www.salon-sie.com/foro-profesional.htm
+                - img "Foro profesional" [ref=e1191]
+            - generic [ref=e1192]:
+              - paragraph [ref=e1193]:
+                - link "SALÓN SIE HOME" [ref=e1194] [cursor=pointer]:
+                  - /url: https://www.salon-sie.com/
+              - heading [level=2] [ref=e1195]:
+                - link "Inscripciones abiertas para asistir al Foro Profesional Inmobiliario de SIE Home. Consulta el programa" [ref=e1196] [cursor=pointer]:
+                  - /url: https://www.salon-sie.com/foro-profesional.htm
+              - paragraph [ref=e1197]: 20 de noviembre Palacio Euskalduna
+          - article [ref=e1199]:
+            - figure [ref=e1200]:
+              - link [ref=e1201] [cursor=pointer]:
+                - /url: https://areapersonal.elcorreo.com/servicios/sorteo/bilbao-basket-baskonia-11960.html#vca=club&vso=elcorreo&vmc=on&vli=terraza-home
+                - img "Bilbao Basket y Baskonia protagonizan un apasionante duelo en Miribilla" [ref=e1202]
+            - generic [ref=e1203]:
+              - paragraph [ref=e1204]:
+                - link "elClub para suscriptores/as" [ref=e1205] [cursor=pointer]:
+                  - /url: https://areapersonal.elcorreo.com/servicios/mi-club.html
+              - heading [level=2] [ref=e1206]:
+                - link "Bilbao Basket y Baskonia protagonizan un apasionante duelo en Miribilla" [ref=e1207] [cursor=pointer]:
+                  - /url: https://areapersonal.elcorreo.com/servicios/sorteo/bilbao-basket-baskonia-11960.html#vca=club&vso=elcorreo&vmc=on&vli=terraza-home
+              - paragraph [ref=e1208]: Sorteamos 10 entradas dobles 22 de noviembre, Bilbao Arena. Miribilla
+    - generic [ref=e1213]:
+      - paragraph [ref=e1217]:
+        - link "Deportes" [ref=e1218] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/deportes/
+      - generic [ref=e1222]:
+        - generic [ref=e1224]:
+          - article [ref=e1226]:
+            - figure "Kylian Mbappé celebra un gol en el Carlos Tartiere durante el partido en el que recibió insultos racistas. (Pankra Nieto / Reuters)" [ref=e1227]:
+              - link [ref=e1228] [cursor=pointer]:
+                - /url: /deportes/futbol/liga-primera/once-meses-prision-dirigir-insultos-racistas-mbappe-20261117120804-ntrc.html
+                - img "Kylian Mbappé celebra un gol en el Carlos Tartiere durante el partido en el que recibió insultos racistas" [ref=e1229]
+              - generic [aria-hidden] [ref=e1230]: Kylian Mbappé celebra un gol en el Carlos Tartiere durante el partido en el que recibió insultos racistas. (Pankra Nieto / Reuters)
+            - generic [ref=e1231]:
+              - heading [level=2] [ref=e1232]:
+                - link "Once meses de prisión por dirigir insultos racistas a Mbappé en el Carlos Tartiere" [ref=e1233] [cursor=pointer]:
+                  - /url: /deportes/futbol/liga-primera/once-meses-prision-dirigir-insultos-racistas-mbappe-20261117120804-ntrc.html
+              - paragraph [ref=e1234]: El aficionado que ha sido condenado por estos hechos no podrá acceder durante dos años a los estadios de la Liga
+              - paragraph [ref=e1235]:
+                - link "Óscar Bellot" [ref=e1237] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/oscar-bellot-114.html
+                - text: Madrid
+          - article [ref=e1239]:
+            - generic [ref=e1240]:
+              - paragraph [ref=e1241]: ATP Finals
+              - heading [level=2] [ref=e1242]:
+                - link "Jódar se vacía y está virtualmente fuera de las Finales ATP" [ref=e1243] [cursor=pointer]:
+                  - /url: /deportes/tenis/jodar-desinfla-ante-fils-20261117160657-ntrc.html
+              - paragraph [ref=e1244]: El madrileño se queda a las puertas de la eliminación después de perder contra Fils en un encuentro en el que terminó sin energía (4-6, 6-2 y 6-2)
+              - paragraph [ref=e1245]: Enric Gardiner
+        - generic [ref=e1247]:
+          - article [ref=e1249]:
+            - figure [ref=e1250]:
+              - link [ref=e1251] [cursor=pointer]:
+                - /url: /deportes/futbol/alemania-dice-adios-adidas-anos-seis-estrellas-20261117175726-ntrc.html
+                - img "Los jugadores de Alemania se despiden de los aficionados tras ganar 5-0 a Países Bajos." [ref=e1252]
+            - generic [ref=e1253]:
+              - heading [level=2] [ref=e1254]:
+                - link "Alemania dice adiós a Adidas 72 años y seis estrellas después" [ref=e1255] [cursor=pointer]:
+                  - /url: /deportes/futbol/alemania-dice-adios-adidas-anos-seis-estrellas-20261117175726-ntrc.html
+              - paragraph [ref=e1256]:
+                - link "Javier Varela" [ref=e1258] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/javier-varela-385.html
+          - article [ref=e1260]:
+            - figure [ref=e1261]:
+              - link [ref=e1262] [cursor=pointer]:
+                - /url: /deportes/pelota/nueva-liga-kutxabank-paleta-cuero-femenina-reunira-20261117184022-nt.html
+                - img "Imagen de los pelotaris participantes en las competiciones y patrocinadores" [ref=e1263]
+            - generic [ref=e1264]:
+              - heading [level=2] [ref=e1265]:
+                - link "La nueva Liga Kutxabank de paleta cuero femenina reunirá a ocho pelotaris" [ref=e1266] [cursor=pointer]:
+                  - /url: /deportes/pelota/nueva-liga-kutxabank-paleta-cuero-femenina-reunira-20261117184022-nt.html
+              - paragraph [ref=e1267]:
+                - link "Juan Pablo Martín" [ref=e1269] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/juan-pablo-martin-6324.html
+    - generic [ref=e1275]:
+      - paragraph [ref=e1279]:
+        - link "Sociedad" [ref=e1280] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/sociedad/
+      - generic [ref=e1285]:
+        - generic [ref=e1287]:
+          - article [ref=e1289]:
+            - generic [ref=e1290]:
+              - heading [level=2] [ref=e1291]:
+                - link "Condenado en Euskadi a 14 años de prisión por agredir sexualmente a la hija menor con discapacidad de su pareja" [ref=e1292] [cursor=pointer]:
+                  - /url: /sociedad/condenado-euskadi-anos-prision-agredir-sexualmente-hija-20261117145044-nt.html
+              - paragraph [ref=e1293]: El TSJPV confirma la sentencia de la Audiencia Provincial de Gipuzkoa, que fija además una indemnización de 40.000 euros y seis años de libertad vigilada
+              - paragraph [ref=e1294]:
+                - link "Alba Cárcamo" [ref=e1296] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/alba-carcamo-3261.html
+          - article [ref=e1298]:
+            - figure [ref=e1299]:
+              - link [ref=e1300] [cursor=pointer]:
+                - /url: /tecnologia/ataque-informatico-infecta-webs-178-organizaciones-robar-20261117145855-ntrc.html
+                - img "Información del iPhone 12 reflejada a través del logo de Apple." [ref=e1301]
+            - generic [ref=e1302]:
+              - heading [level=2] [ref=e1303]:
+                - link "Un ataque informático infecta las webs de 178 organizaciones para robar criptomonedas y acceder a dispositivos de Apple" [ref=e1304] [cursor=pointer]:
+                  - /url: /tecnologia/ataque-informatico-infecta-webs-178-organizaciones-robar-20261117145855-ntrc.html
+              - paragraph [ref=e1305]:
+                - link "Miguel G. Casallo" [ref=e1307] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/miguel-g-casallo-7501.html
+        - generic [ref=e1309]:
+          - article [ref=e1311]:
+            - figure [ref=e1312]:
+              - link [ref=e1313] [cursor=pointer]:
+                - /url: /sociedad/papa-cierra-puerta-ordenacion-sacerdotal-hombres-casados-20261117115038-ntrc.html
+                - img "El Papa, en el avión que le ha traído de regreso a Roma." [ref=e1314]
+            - generic [ref=e1315]:
+              - heading [level=2] [ref=e1316]:
+                - link "El Papa cierra la puerta a la ordenación sacerdotal de hombres casados porque su prioridad es «promover la unidad»" [ref=e1317] [cursor=pointer]:
+                  - /url: /sociedad/papa-cierra-puerta-ordenacion-sacerdotal-hombres-casados-20261117115038-ntrc.html
+              - paragraph [ref=e1318]: León XIV recuerda a los obispos en el vuelo de vuelta a Roma tras su viaje por América Latina que «tienen que cumplir» con las víctimas de abusos
+              - paragraph [ref=e1319]:
+                - link "Darío Menor" [ref=e1321] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/dario-menor-5745.html
+                - text: Roma
+          - article [ref=e1323]:
+            - generic [ref=e1324]:
+              - heading [level=2] [ref=e1325]:
+                - link "Las familias de las 69 víctimas del accidente ferroviario de Urda ya han recibido los restos de sus seres queridos" [ref=e1326] [cursor=pointer]:
+                  - /url: /politica/familias-victimas-accidente-ferroviario-urda-recibido-restos-20261117194822-ntrc.html
+              - paragraph [ref=e1327]: Las identificaciones se han completado en los institutos de Medicina Legal de Toledo y Ciudad Real
+              - paragraph [ref=e1328]:
+                - link "Javier Arias Lomo" [ref=e1330] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/javier-arias-lomo-3895.html
+    - generic [ref=e1336]:
+      - link [ref=e1341] [cursor=pointer]:
+        - /url: /de-tiendas/#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+        - img "De Tiendas Logo" [ref=e1342]
+      - generic [ref=e1343]:
+        - article [ref=e1345]:
+          - figure [ref=e1346]:
+            - link [ref=e1347] [cursor=pointer]:
+              - /url: /de-tiendas/regalos/ganado-pierdas-estos-caprichos-dyson-mereces-regalarte-esta-navidad-20261117164057-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+              - img "No te pierdas estos caprichos Dyson que mereces regalarte este Black Friday y ahorra hasta 400€" [ref=e1348]
+          - heading [level=2] [ref=e1350]:
+            - link "No te pierdas estos caprichos Dyson que mereces regalarte este Black Friday y ahorra hasta 400€" [ref=e1351] [cursor=pointer]:
+              - /url: /de-tiendas/regalos/ganado-pierdas-estos-caprichos-dyson-mereces-regalarte-esta-navidad-20261117164057-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+        - article [ref=e1353]:
+          - figure [ref=e1354]:
+            - link [ref=e1355] [cursor=pointer]:
+              - /url: /de-tiendas/estilo-de-vida/medir-tension-nunca-comodo-descubre-omron-intelli-bluetooth-guarda-medicion-movil-20261117085306-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+              - 'img "Medir la tensión nunca fue tan cómodo: descubre y guarda la medición en el móvil" [ref=e1356]'
+          - heading [level=2] [ref=e1358]:
+            - 'link "Medir la tensión nunca fue tan cómodo: descubre y guarda la medición en el móvil" [ref=e1359] [cursor=pointer]':
+              - /url: /de-tiendas/estilo-de-vida/medir-tension-nunca-comodo-descubre-omron-intelli-bluetooth-guarda-medicion-movil-20261117085306-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+        - article [ref=e1361]:
+          - figure [ref=e1362]:
+            - link [ref=e1363] [cursor=pointer]:
+              - /url: /de-tiendas/estilo-de-vida/mejores-termos-tazas-termicas-acero-para-viajar-llevar-cualquier-parte-20261117085818-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+              - img "Los mejores termos y tazas térmicas de acero para viajar o llevar cualquier parte" [ref=e1364]
+          - heading [level=2] [ref=e1366]:
+            - link "Los mejores termos y tazas térmicas de acero para viajar o llevar cualquier parte" [ref=e1367] [cursor=pointer]:
+              - /url: /de-tiendas/estilo-de-vida/mejores-termos-tazas-termicas-acero-para-viajar-llevar-cualquier-parte-20261117085818-ntrc.html#vca=modulos&vso=elcorreo&vmc=de-tiendas&vli=de-tiendas
+        - generic [ref=e1372]:
+          - list [ref=e1374]:
+            - listitem [ref=e1375]:
+              - generic [ref=e1376]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1377]:
+                - figure [ref=e1378]:
+                  - link [ref=e1379] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Tratamiento de manchas cutáneas" [ref=e1380]
+                - generic [ref=e1381]:
+                  - paragraph [ref=e1382]:
+                    - link "Tratamiento de manchas cutáneas" [ref=e1383] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1384]: Clínica Euskalduna (Dra. Muguerza / Dr. Franco) | Bilbao
+                  - generic [ref=e1386]:
+                    - paragraph [ref=e1387]: 125€
+                    - link "Ver Oferta" [ref=e1388] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1389]:
+              - generic [ref=e1390]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1391]:
+                - figure [ref=e1392]:
+                  - link [ref=e1393] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Concierto único de la BOS para redescubrir la fuerza sonora del órgano en Euskalduna Bilbao" [ref=e1394]
+                - generic [ref=e1395]:
+                  - paragraph [ref=e1396]:
+                    - link "Concierto único de la BOS para redescubrir la fuerza sonora del órgano en Euskalduna Bilbao" [ref=e1397] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1398]: "Canje del cupón: Tienda de El Correo Bilbao | Bilbao"
+                  - generic [ref=e1400]:
+                    - paragraph [ref=e1401]: 14€
+                    - link "Ver Oferta" [ref=e1402] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1403]:
+              - generic [ref=e1404]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/blanqueamiento-dental-led-limpieza-rp-24431.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1405]:
+                - figure [ref=e1406]:
+                  - link [ref=e1407] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/blanqueamiento-dental-led-limpieza-rp-24431.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Blanqueamiento dental Led + Limpieza" [ref=e1408]
+                - generic [ref=e1409]:
+                  - paragraph [ref=e1410]:
+                    - link "Blanqueamiento dental Led + Limpieza" [ref=e1411] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/blanqueamiento-dental-led-limpieza-rp-24431.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1412]: Clínica Bilbodent | Bilbao
+                  - generic [ref=e1414]:
+                    - paragraph [ref=e1415]: 99€
+                    - link "Ver Oferta" [ref=e1416] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/blanqueamiento-dental-led-limpieza-rp-24431.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1417]:
+              - generic [ref=e1418]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/3-sesiones-radiofrecuencia-facial-leioa-24429.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1419]:
+                - figure [ref=e1420]:
+                  - link [ref=e1421] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/3-sesiones-radiofrecuencia-facial-leioa-24429.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "3 sesiones de radiofrecuencia facial en Leioa" [ref=e1422]
+                - generic [ref=e1423]:
+                  - paragraph [ref=e1424]:
+                    - link "3 sesiones de radiofrecuencia facial en Leioa" [ref=e1425] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/3-sesiones-radiofrecuencia-facial-leioa-24429.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1426]: Clínica Bizkaia
+                  - generic [ref=e1428]:
+                    - paragraph [ref=e1429]: 120€
+                    - link "Ver Oferta" [ref=e1430] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/3-sesiones-radiofrecuencia-facial-leioa-24429.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1431]:
+              - generic [ref=e1432]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/entradas-tardeos-bilboleo-14-o-28-noviembre-bilbao-24427.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1433]:
+                - figure [ref=e1434]:
+                  - link [ref=e1435] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/entradas-tardeos-bilboleo-14-o-28-noviembre-bilbao-24427.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Entradas Tardeos Bilboleo 14 y/o 28 de noviembre en Bilbao" [ref=e1436]
+                - generic [ref=e1437]:
+                  - paragraph [ref=e1438]:
+                    - link "Entradas Tardeos Bilboleo 14 y/o 28 de noviembre en Bilbao" [ref=e1439] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/entradas-tardeos-bilboleo-14-o-28-noviembre-bilbao-24427.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1440]: Descarga tu entrada desde tu área de usuario y preséntala en la discoteca elegida, en horario de 18:00 a 19:30 horas | Bilbao
+                  - generic [ref=e1442]:
+                    - paragraph [ref=e1443]: 8€
+                    - link "Ver Oferta" [ref=e1444] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/entradas-tardeos-bilboleo-14-o-28-noviembre-bilbao-24427.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1445]:
+              - generic [ref=e1446]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24425.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1447]:
+                - figure [ref=e1448]:
+                  - link [ref=e1449] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24425.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Tratamiento de manchas cutáneas" [ref=e1450]
+                - generic [ref=e1451]:
+                  - paragraph [ref=e1452]:
+                    - link "Tratamiento de manchas cutáneas" [ref=e1453] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24425.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1454]: Clínica Euskalduna (Dra. Muguerza / Dr. Franco) | Bilbao
+                  - generic [ref=e1456]:
+                    - paragraph [ref=e1457]: 125€
+                    - link "Ver Oferta" [ref=e1458] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24425.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1459]:
+              - generic [ref=e1460]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/masaje-descontracturante-bilbao-24422.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1461]:
+                - figure [ref=e1462]:
+                  - link [ref=e1463] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/masaje-descontracturante-bilbao-24422.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Masaje descontracturante en Bilbao" [ref=e1464]
+                - generic [ref=e1465]:
+                  - paragraph [ref=e1466]:
+                    - link "Masaje descontracturante en Bilbao" [ref=e1467] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/masaje-descontracturante-bilbao-24422.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1468]: Centro Nerea Buján
+                  - generic [ref=e1470]:
+                    - paragraph [ref=e1471]: 24,90€
+                    - link "Ver Oferta" [ref=e1472] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/masaje-descontracturante-bilbao-24422.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1473]:
+              - generic [ref=e1474]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-oficial-caldera-rp-24421.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1475]:
+                - figure [ref=e1476]:
+                  - link [ref=e1477] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-oficial-caldera-rp-24421.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Revisión oficial de caldera" [ref=e1478]
+                - generic [ref=e1479]:
+                  - paragraph [ref=e1480]:
+                    - link "Revisión oficial de caldera" [ref=e1481] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-oficial-caldera-rp-24421.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1482]: Txendoa | Leioa
+                  - generic [ref=e1484]:
+                    - paragraph [ref=e1485]: 69,90€
+                    - link "Ver Oferta" [ref=e1486] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-oficial-caldera-rp-24421.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1487]:
+              - generic [ref=e1488]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cambio-correa-distribucion-cambio-aceite-bilbao-24420.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1489]:
+                - figure [ref=e1490]:
+                  - link [ref=e1491] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cambio-correa-distribucion-cambio-aceite-bilbao-24420.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Cambio de correa de distribución + cambio de aceite en Bilbao" [ref=e1492]
+                - generic [ref=e1493]:
+                  - paragraph [ref=e1494]:
+                    - link "Cambio de correa de distribución + cambio de aceite en Bilbao" [ref=e1495] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cambio-correa-distribucion-cambio-aceite-bilbao-24420.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1496]: Talleres Autojarre
+                  - generic [ref=e1498]:
+                    - paragraph [ref=e1499]: 319€
+                    - link "Ver Oferta" [ref=e1500] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cambio-correa-distribucion-cambio-aceite-bilbao-24420.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1501]:
+              - generic [ref=e1502]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-ginecologica-dr.-gurrea-rp-24419.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1503]:
+                - figure [ref=e1504]:
+                  - link [ref=e1505] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-ginecologica-dr.-gurrea-rp-24419.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Revisión ginecológica con el Dr. Gurrea" [ref=e1506]
+                - generic [ref=e1507]:
+                  - paragraph [ref=e1508]:
+                    - link "Revisión ginecológica con el Dr. Gurrea" [ref=e1509] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-ginecologica-dr.-gurrea-rp-24419.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1510]: Clínica Euskalduna - Doctor Gurrea
+                  - generic [ref=e1512]:
+                    - paragraph [ref=e1513]: 66€
+                    - link "Ver Oferta" [ref=e1514] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/revision-ginecologica-dr.-gurrea-rp-24419.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1515]:
+              - generic [ref=e1516]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/peio-rivas-estrena-palabras-experiencia-magia-moderna-desafia-memoria-entra-24415.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1517]:
+                - figure [ref=e1518]:
+                  - link [ref=e1519] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/peio-rivas-estrena-palabras-experiencia-magia-moderna-desafia-memoria-entra-24415.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - 'img "Peio Rivas estrena “Sin palabras”: una experiencia de magia moderna ¡Entradas limitadas!" [ref=e1520]'
+                - generic [ref=e1521]:
+                  - paragraph [ref=e1522]:
+                    - 'link "Peio Rivas estrena “Sin palabras”: una experiencia de magia moderna ¡Entradas limitadas!" [ref=e1523] [cursor=pointer]':
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/peio-rivas-estrena-palabras-experiencia-magia-moderna-desafia-memoria-entra-24415.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1524]: Teatro Salesianos Deusto | Bilbao
+                  - generic [ref=e1526]:
+                    - paragraph [ref=e1527]: 17,50€
+                    - link "Ver Oferta" [ref=e1528] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/peio-rivas-estrena-palabras-experiencia-magia-moderna-desafia-memoria-entra-24415.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1529]:
+              - generic [ref=e1530]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/haz-peque-protagonista-propio-cuento-1-cuento-personalizado-299-o-2-479-24414.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1531]:
+                - figure [ref=e1532]:
+                  - link [ref=e1533] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/haz-peque-protagonista-propio-cuento-1-cuento-personalizado-299-o-2-479-24414.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - 'img "Haz de tu peque el protagonista de su propio cuento: 1 cuento personalizado por 29,90 € o 2 por 49,90 €" [ref=e1534]'
+                - generic [ref=e1535]:
+                  - paragraph [ref=e1536]:
+                    - 'link "Haz de tu peque el protagonista de su propio cuento: 1 cuento personalizado por 29,90 € o 2 por 49,90 €" [ref=e1537] [cursor=pointer]':
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/haz-peque-protagonista-propio-cuento-1-cuento-personalizado-299-o-2-479-24414.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1538]: "Aventopía - Cuentos Personalizados – Tfno.: 604 852 317"
+                  - generic [ref=e1540]:
+                    - paragraph [ref=e1541]: 29,90€
+                    - link "Ver Oferta" [ref=e1542] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/haz-peque-protagonista-propio-cuento-1-cuento-personalizado-299-o-2-479-24414.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1543]:
+              - generic [ref=e1544]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/limpieza-facial-tratamiento-cara-cuello-escote-ojos-24413.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1545]:
+                - figure [ref=e1546]:
+                  - link [ref=e1547] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/limpieza-facial-tratamiento-cara-cuello-escote-ojos-24413.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Limpieza facial con tratamiento en cara, cuello, escote y ojos" [ref=e1548]
+                - generic [ref=e1549]:
+                  - paragraph [ref=e1550]:
+                    - link "Limpieza facial con tratamiento en cara, cuello, escote y ojos" [ref=e1551] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/limpieza-facial-tratamiento-cara-cuello-escote-ojos-24413.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1552]: CURATED.BY AC
+                  - generic [ref=e1554]:
+                    - paragraph [ref=e1555]: 19,90€
+                    - link "Ver Oferta" [ref=e1556] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/limpieza-facial-tratamiento-cara-cuello-escote-ojos-24413.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1557]:
+              - generic [ref=e1558]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/sesion-peluqueria-arenas-24385.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1559]:
+                - figure [ref=e1560]:
+                  - link [ref=e1561] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/sesion-peluqueria-arenas-24385.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Sesión de peluquería en Las Arenas" [ref=e1562]
+                - generic [ref=e1563]:
+                  - paragraph [ref=e1564]:
+                    - link "Sesión de peluquería en Las Arenas" [ref=e1565] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/sesion-peluqueria-arenas-24385.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1566]: Peluquería Trois Femmes
+                  - generic [ref=e1568]:
+                    - paragraph [ref=e1569]: 19,90€
+                    - link "Ver Oferta" [ref=e1570] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/sesion-peluqueria-arenas-24385.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1571]:
+              - generic [ref=e1572]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/combate-grasa-localizada-unica-sesion-elimina-kilitos-verano-24383.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1573]:
+                - figure [ref=e1574]:
+                  - link [ref=e1575] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/combate-grasa-localizada-unica-sesion-elimina-kilitos-verano-24383.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Combate la grasa localizada en una única sesión ¡Elimina esos kilitos de más!" [ref=e1576]
+                - generic [ref=e1577]:
+                  - paragraph [ref=e1578]:
+                    - link "Combate la grasa localizada en una única sesión ¡Elimina esos kilitos de más!" [ref=e1579] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/combate-grasa-localizada-unica-sesion-elimina-kilitos-verano-24383.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1580]: Clínica Euskalduna (Dra. Muguerza / Dr. Franco) | Bilbao
+                  - generic [ref=e1582]:
+                    - paragraph [ref=e1583]: 225€
+                    - link "Ver Oferta" [ref=e1584] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/combate-grasa-localizada-unica-sesion-elimina-kilitos-verano-24383.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1585]:
+              - generic [ref=e1586]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/hotel-4-desayuno-entradas-guggenheim-24382.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1587]:
+                - figure [ref=e1588]:
+                  - link [ref=e1589] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/hotel-4-desayuno-entradas-guggenheim-24382.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Hotel de 4* con desayuno y entradas al Guggenheim" [ref=e1590]
+                - generic [ref=e1591]:
+                  - paragraph [ref=e1592]:
+                    - link "Hotel de 4* con desayuno y entradas al Guggenheim" [ref=e1593] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/hotel-4-desayuno-entradas-guggenheim-24382.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1594]: URH Palacio de Oriol | Santurtzi
+                  - generic [ref=e1596]:
+                    - paragraph [ref=e1597]: 100€
+                    - link "Ver Oferta" [ref=e1598] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/hotel-4-desayuno-entradas-guggenheim-24382.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1599]:
+              - generic [ref=e1600]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/plan-familia-bbk-karpin-fauna-entradas-limitadas-24380.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1601]:
+                - figure [ref=e1602]:
+                  - link [ref=e1603] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/plan-familia-bbk-karpin-fauna-entradas-limitadas-24380.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Plan en familia esta Navidad en BBK Karpin Fauna ¡Entradas limitadas!" [ref=e1604]
+                - generic [ref=e1605]:
+                  - paragraph [ref=e1606]:
+                    - link "Plan en familia esta Navidad en BBK Karpin Fauna ¡Entradas limitadas!" [ref=e1607] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/plan-familia-bbk-karpin-fauna-entradas-limitadas-24380.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1608]: Karpin Fauna
+                  - generic [ref=e1610]:
+                    - paragraph [ref=e1611]: 9€
+                    - link "Ver Oferta" [ref=e1612] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/plan-familia-bbk-karpin-fauna-entradas-limitadas-24380.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1613]:
+              - generic [ref=e1614]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cafetera-aroma-gratis-comprando-450-capsulas-cafe-fortaleza-transporte-grat-24379.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1615]:
+                - figure [ref=e1616]:
+                  - link [ref=e1617] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cafetera-aroma-gratis-comprando-450-capsulas-cafe-fortaleza-transporte-grat-24379.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Cafetera Aroma gratis comprando 450 cápsulas de Café Fortaleza ¡El regalo perfecto!" [ref=e1618]
+                - generic [ref=e1619]:
+                  - paragraph [ref=e1620]:
+                    - link "Cafetera Aroma gratis comprando 450 cápsulas de Café Fortaleza ¡El regalo perfecto!" [ref=e1621] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cafetera-aroma-gratis-comprando-450-capsulas-cafe-fortaleza-transporte-grat-24379.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1622]: Envío a domicilio
+                  - generic [ref=e1624]:
+                    - paragraph [ref=e1625]: 253€
+                    - link "Ver Oferta" [ref=e1626] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/cafetera-aroma-gratis-comprando-450-capsulas-cafe-fortaleza-transporte-grat-24379.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1627]:
+              - generic [ref=e1628]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/luce-manicura-gel-brillo-blindado-e-irrompible-24377.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1629]:
+                - figure [ref=e1630]:
+                  - link [ref=e1631] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/luce-manicura-gel-brillo-blindado-e-irrompible-24377.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Luce una manicura de gel con un brillo blindado e irrompible" [ref=e1632]
+                - generic [ref=e1633]:
+                  - paragraph [ref=e1634]:
+                    - link "Luce una manicura de gel con un brillo blindado e irrompible" [ref=e1635] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/luce-manicura-gel-brillo-blindado-e-irrompible-24377.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1636]: Bellas Beauty Fitness Spa
+                  - generic [ref=e1638]:
+                    - paragraph [ref=e1639]: 29€
+                    - link "Ver Oferta" [ref=e1640] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/luce-manicura-gel-brillo-blindado-e-irrompible-24377.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1641]:
+              - generic [ref=e1642]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1643]:
+                - figure [ref=e1644]:
+                  - link [ref=e1645] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Tratamiento de manchas cutáneas" [ref=e1646]
+                - generic [ref=e1647]:
+                  - paragraph [ref=e1648]:
+                    - link "Tratamiento de manchas cutáneas" [ref=e1649] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1650]: Clínica Euskalduna (Dra. Muguerza / Dr. Franco) | Bilbao
+                  - generic [ref=e1652]:
+                    - paragraph [ref=e1653]: 125€
+                    - link "Ver Oferta" [ref=e1654] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/tratamiento-manchas-cutaneas-24347.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+            - listitem [ref=e1655]:
+              - generic [ref=e1656]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'link "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"':
+                        - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                        - 'img "Ofertas en Bilbao y Bizkaia: cupones con descuentos de hasta un 70% | Oferplan El Correo"'
+              - generic [ref=e1657]:
+                - figure [ref=e1658]:
+                  - link [ref=e1659] [cursor=pointer]:
+                    - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                    - img "Concierto único de la BOS para redescubrir la fuerza sonora del órgano en Euskalduna Bilbao" [ref=e1660]
+                - generic [ref=e1661]:
+                  - paragraph [ref=e1662]:
+                    - link "Concierto único de la BOS para redescubrir la fuerza sonora del órgano en Euskalduna Bilbao" [ref=e1663] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+                  - paragraph [ref=e1664]: "Canje del cupón: Tienda de El Correo Bilbao | Bilbao"
+                  - generic [ref=e1666]:
+                    - paragraph [ref=e1667]: 14€
+                    - link "Ver Oferta" [ref=e1668] [cursor=pointer]:
+                      - /url: https://oferplan.elcorreo.com/ofertas-descuentos/concierto-unico-de-la-bos-para-redescubrir-la-fuerza-sonora-del-organo-en-e-24432.html?edicion=bizkaia#vso=elcorreo&vmc=320x396-au&vli=portada&vca=oferplanpubli&ns_fee=0
+          - generic:
+            - button "Anterior" [ref=e1669] [cursor=pointer]
+            - button "Siguiente" [ref=e1672] [cursor=pointer]
+    - generic [ref=e1679]:
+      - paragraph [ref=e1683]:
+        - link "Mundo" [ref=e1684] [cursor=pointer]:
+          - /url: https://www.elcorreo.com/internacional/
+      - generic [ref=e1688]:
+        - generic [ref=e1690]:
+          - article [ref=e1692]:
+            - figure "La primera ministra danesa, Mette Fredericksen, en el acto de presentación del plan, en Viena. (Efe)" [ref=e1693]:
+              - link [ref=e1694] [cursor=pointer]:
+                - /url: /internacional/europa/europa-abraza-linea-dura-extrema-derecha-impulsar-20261117194058-ntrc.html
+                - img "La primera ministra danesa, Mette Fredericksen, en el acto de presentación del plan, en Viena." [ref=e1695]
+              - generic [aria-hidden] [ref=e1696]: La primera ministra danesa, Mette Fredericksen, en el acto de presentación del plan, en Viena. (Efe)
+            - generic [ref=e1697]:
+              - heading [level=2] [ref=e1698]:
+                - link "Europa abraza la línea dura de la extrema derecha al impulsar un centro de deportación en Ruanda" [ref=e1699] [cursor=pointer]:
+                  - /url: /internacional/europa/europa-abraza-linea-dura-extrema-derecha-impulsar-20261117194058-ntrc.html
+              - paragraph [ref=e1700]: La ONU muestra su «preocupación» tras el acuerdo de cinco socios comunitarios para expulsar migrantes a ese país africano
+              - paragraph [ref=e1701]:
+                - link "J. Gómez Peña" [ref=e1703] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/jesus-gomez-pena-952.html
+          - article [ref=e1705]:
+            - generic [ref=e1706]:
+              - heading [level=2] [ref=e1707]:
+                - link "Los partidos árabes facilitan a Eisenkot el control del Parlamento israelí" [ref=e1708] [cursor=pointer]:
+                  - /url: /internacional/oriente-proximo/partidos-arabes-facilitan-eisenkot-control-parlamento-israeli-20261117203010-ntrc.html
+              - paragraph [ref=e1709]: La nueva mayoría quiere derogar las reformas de Netanyahu mientras la extrema derecha denuncia el peso decisivo de los diputados árabes
+              - paragraph [ref=e1710]:
+                - link "Mikel Ayestaran" [ref=e1712] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/mikel-ayestaran-5744.html
+                - text: Corresponsal. Estambul
+        - generic [ref=e1714]:
+          - article [ref=e1716]:
+            - figure [ref=e1717]:
+              - link [ref=e1718] [cursor=pointer]:
+                - /url: /internacional/africa/mision-onu-sahara-occidental-completara-retirada-proximo-20261117183519-ntrc.html
+                - img "Personal de la Minurso en el Sáhara Occidental." [ref=e1719]
+            - generic [ref=e1720]:
+              - heading [level=2] [ref=e1721]:
+                - link "La misión de la ONU en el Sáhara Occidental completará su retirada el próximo 31 de enero" [ref=e1722] [cursor=pointer]:
+                  - /url: /internacional/africa/mision-onu-sahara-occidental-completara-retirada-proximo-20261117183519-ntrc.html
+              - paragraph [ref=e1723]:
+                - link "María Rego" [ref=e1725] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/maria-rego-97.html
+          - article [ref=e1727]:
+            - figure [ref=e1728]:
+              - link [ref=e1729] [cursor=pointer]:
+                - /url: /internacional/europa/ucrania-inutiliza-parte-puente-crimea-nuevo-ataque-20261117184112-ntrc.html
+                - 'img "Imagen superior: vista del puente de Kerch en octubre de 2022. Imagen inferior: captura de un vídeo publicado el 17 de noviembre que muestra la ausencia de uno de los arcos" [ref=e1730]'
+            - generic [ref=e1731]:
+              - heading [level=2] [ref=e1732]:
+                - link "Ucrania inutiliza parte del puente de Crimea en un nuevo ataque con misiles" [ref=e1733] [cursor=pointer]:
+                  - /url: /internacional/europa/ucrania-inutiliza-parte-puente-crimea-nuevo-ataque-20261117184112-ntrc.html
+              - paragraph [ref=e1734]:
+                - link "Ekaitz Vargas" [ref=e1736] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/ekaitz-vargas-7388.html
+    - generic [ref=e1743]:
+      - link "Imagen SVG AÑADIDA" [ref=e1746] [cursor=pointer]:
+        - /url: https://www.mujerhoy.com/
+        - img "Imagen SVG AÑADIDA"
+      - article [ref=e1748]:
+        - figure [ref=e1749]:
+          - link [ref=e1750] [cursor=pointer]:
+            - /url: https://www.mujerhoy.com/placeres/cultura/richard-avedon-documental-netflix-fotografo-historia-moda-20261117140000-nt.html#vca=modulos&vso=elcorreo&vmc=mh&vli=portada
+            - 'img "Richard Avedon, el fotógrafo que cambió para siempre la moda: así es el documental que recupera su fascinante historia" [ref=e1751]'
+        - generic [ref=e1752]:
+          - heading [level=2] [ref=e1753]:
+            - 'link "Richard Avedon, el fotógrafo que cambió para siempre la moda: así es el documental que recupera su fascinante historia" [ref=e1754] [cursor=pointer]':
+              - /url: https://www.mujerhoy.com/placeres/cultura/richard-avedon-documental-netflix-fotografo-historia-moda-20261117140000-nt.html#vca=modulos&vso=elcorreo&vmc=mh&vli=portada
+          - heading [level=3] [ref=e1755]:
+            - link "Netflix estrena 'Avedon', un documental dirigido por Ron Howard que recupera la vida y el legado del fotógrafo que revolucionó las revistas de moda, y creó algunas de las imágenes más icónicas del siglo XX." [ref=e1756] [cursor=pointer]:
+              - /url: https://www.mujerhoy.com/placeres/cultura/richard-avedon-documental-netflix-fotografo-historia-moda-20261117140000-nt.html#vca=modulos&vso=elcorreo&vmc=mh&vli=portada
+          - paragraph [ref=e1757]: Carla Domínguez
+      - article [ref=e1759]:
+        - generic [ref=e1760]:
+          - heading [level=2] [ref=e1761]:
+            - link "La demoledora crítica de 'The Atlantic' sobre la elección de Robert Pattison como James Bond" [ref=e1762] [cursor=pointer]:
+              - /url: https://www.mujerhoy.com/placeres/cultura/demoledora-critica-the-atlantic-eleccion-robert-pattinson-james-bond-20261117113959-nt.html#vca=modulos&vso=elcorreo&vmc=mh&vli=portada
+          - heading [level=3] [ref=e1763]:
+            - link "«James Bond es amigo mío. Y tú, Robert Pattinson, no eres James Bond», dice el duro artículo de la prestigiosa revista." [ref=e1764] [cursor=pointer]:
+              - /url: https://www.mujerhoy.com/placeres/cultura/demoledora-critica-the-atlantic-eleccion-robert-pattinson-james-bond-20261117113959-nt.html#vca=modulos&vso=elcorreo&vmc=mh&vli=portada
+          - paragraph [ref=e1765]: Rodrigo Carretero
+    - generic [ref=e1768]:
+      - paragraph [ref=e1772]: Futbol vizcaíno
+      - generic [ref=e1773]:
+        - generic [ref=e1775]:
+          - article [ref=e1777]:
+            - figure [ref=e1778]:
+              - link [ref=e1779] [cursor=pointer]:
+                - /url: /deporte-femenino/futbol/desigualdad-arbitral-liga-vasca-femenina-bizkaia-solo-20261117125142-nt.html
+                - 'img "«Desigualdad» arbitral en la Liga Vasca femenina: en Bizkaia solo pita un árbitro y en el resto de Euskadi, tres" [ref=e1780]'
+            - generic [ref=e1781]:
+              - heading [level=2] [ref=e1782]:
+                - 'link "«Desigualdad» arbitral en la Liga Vasca femenina: en Bizkaia solo pita un árbitro y en el resto de Euskadi, tres" [ref=e1783] [cursor=pointer]':
+                  - /url: /deporte-femenino/futbol/desigualdad-arbitral-liga-vasca-femenina-bizkaia-solo-20261117125142-nt.html
+              - paragraph [ref=e1784]:
+                - link "Alain Mateos" [ref=e1786] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/alain-mateos-6643.html
+          - article [ref=e1788]:
+            - figure [ref=e1789]:
+              - link "Sestao vibra con sus campeones" [ref=e1790] [cursor=pointer]:
+                - /url: /deportes/futbol/segunda-rfef/sestao-vibra-campeones-20261116221721-nt.html
+                - img "Sestao vibra con sus campeones" [ref=e1791]
+                - paragraph [ref=e1793]
+            - generic [ref=e1800]:
+              - paragraph [ref=e1801]: Copa Federación
+              - heading [level=2] [ref=e1802]:
+                - link "El Sestao River entrega la Copa a su afición" [ref=e1803] [cursor=pointer]:
+                  - /url: /deportes/futbol/segunda-rfef/sestao-vibra-campeones-20261116221721-nt.html
+              - paragraph [ref=e1804]:
+                - link "Peru Olazabal" [ref=e1806] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/peru-olazabal-6651.html
+                - text: Sestao
+              - list [ref=e1808]:
+                - listitem [ref=e1809]:
+                  - link "Galería Celebración por todo lo alto en Sestao" [ref=e1810] [cursor=pointer]:
+                    - /url: /deportes/futbol/segunda-rfef/sestao-celebra-alto-copa-federacion-20261116205928-ga.html
+        - generic [ref=e1812]:
+          - article [ref=e1814]:
+            - figure [ref=e1815]:
+              - link [ref=e1816] [cursor=pointer]:
+                - /url: /deportes/futbol/primera-rfef/arenas-compite-grandes-toca-aprender-cerrar-partidos-20261116141829-nt.html
+                - img "Un desajuste le volvió a costar caro al Arenas." [ref=e1817]
+            - generic [ref=e1818]:
+              - paragraph [ref=e1819]: Primera Federación
+              - heading [level=2] [ref=e1820]:
+                - link "El Arenas ya compite con los grandes, ahora le toca aprender a cerrar partidos" [ref=e1821] [cursor=pointer]:
+                  - /url: /deportes/futbol/primera-rfef/arenas-compite-grandes-toca-aprender-cerrar-partidos-20261116141829-nt.html
+              - paragraph [ref=e1822]: Fernando Romero Getxo
+          - article [ref=e1824]:
+            - figure [ref=e1825]:
+              - link [ref=e1826] [cursor=pointer]:
+                - /url: /deportes/futbol/segunda-rfef/basconia-encadena-tres-partidos-roja-inferioridad-numerica-20261116165602-nt.html
+                - img "Álex Carril, expulsado ante el Deportivo Alavés B, hace una entrada sobre Lander Pinillos." [ref=e1827]
+            - generic [ref=e1828]:
+              - paragraph [ref=e1829]: Segunda Federación
+              - heading [level=2] [ref=e1830]:
+                - link "El Basconia encadena tres partidos con roja y en inferioridad numérica" [ref=e1831] [cursor=pointer]:
+                  - /url: /deportes/futbol/segunda-rfef/basconia-encadena-tres-partidos-roja-inferioridad-numerica-20261116165602-nt.html
+              - paragraph [ref=e1832]:
+                - link "Peru Olazabal" [ref=e1834] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/peru-olazabal-6651.html
+    - generic [ref=e1839]:
+      - paragraph [ref=e1843]: Athletic
+      - generic [ref=e1848]:
+        - generic [ref=e1850]:
+          - article [ref=e1852]:
+            - generic [ref=e1853]:
+              - paragraph [ref=e1854]: Athletic
+              - heading [level=2] [ref=e1855]:
+                - link "La incógnita de Ruiz de Galarreta" [ref=e1856] [cursor=pointer]:
+                  - /url: /athletic/incognita-ruiz-galarreta-20261116005441-nt.html
+              - paragraph [ref=e1857]: A sus 33 años, el eibarrés no tiene ya el protagonismo que tenía y no es fácil saber qué nivel va a poder ofrecer esta temporada
+              - paragraph [ref=e1858]:
+                - link "Jon Agiriano" [ref=e1860] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/jon-agiriano-153.html
+              - list [ref=e1862]:
+                - listitem [ref=e1863]:
+                  - link "Vivián vuelve a lesionarse un mes después de su recuperación" [ref=e1864] [cursor=pointer]:
+                    - /url: /athletic/vivian-vuelve-lesionar-sufre-lesion-moderada-soleo-20261116193505-nt.html
+          - article [ref=e1866]:
+            - figure [ref=e1867]:
+              - link [ref=e1868] [cursor=pointer]:
+                - /url: /athletic/athletic-organizara-nuevo-entrenamiento-puertas-abiertas-proximo-20261116132110-nt.html
+                - img "El Athletic organizará un nuevo entrenamiento a puerta abierta el próximo lunes 23 de noviembre" [ref=e1869]
+            - generic [ref=e1870]:
+              - heading [level=2] [ref=e1871]:
+                - link "El Athletic organizará un nuevo entrenamiento a puerta abierta el próximo lunes 23 de noviembre" [ref=e1872] [cursor=pointer]:
+                  - /url: /athletic/athletic-organizara-nuevo-entrenamiento-puertas-abiertas-proximo-20261116132110-nt.html
+              - paragraph [ref=e1873]:
+                - link "Alain Mateos" [ref=e1875] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/alain-mateos-6643.html
+        - generic [ref=e1877]:
+          - article [ref=e1879]:
+            - figure [ref=e1880]:
+              - link [ref=e1881] [cursor=pointer]:
+                - /url: /deporte-femenino/futbol/athletic-femenino/mirar-clasificacion-favorece-20261116005250-nt.html
+                - img "«Tenemos un grupo para hacer cosas grandes», lanza Víctor Martín, que posa en Lezama para EL CORREO." [ref=e1882]
+            - generic [ref=e1883]:
+              - paragraph [ref=e1884]: Victor Martín | Entrenador del Athletic
+              - heading [level=2] [ref=e1885]:
+                - link "«Mirar la clasificación no favorece en nada»" [ref=e1886] [cursor=pointer]:
+                  - /url: /deporte-femenino/futbol/athletic-femenino/mirar-clasificacion-favorece-20261116005250-nt.html
+              - paragraph [ref=e1887]: El técnico madrileño prefiere ser cauto anteel gran inicio de las rojiblancas, a tres puntos de Europa tras golear en el derbi de Anoeta (1-4)
+              - paragraph [ref=e1888]:
+                - link "Carlos Nieto" [ref=e1890] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/carlos-nieto-5589.html
+          - article [ref=e1892]:
+            - generic [ref=e1893]:
+              - heading [level=2] [ref=e1894]:
+                - link "Vivián vuelve a lesionarse un mes después de su recuperación" [ref=e1895] [cursor=pointer]:
+                  - /url: /athletic/vivian-vuelve-lesionar-sufre-lesion-moderada-soleo-20261116193505-nt.html
+              - paragraph [ref=e1896]: El central vitoriano, que había logrado la confianza de Terzic, se estrenó este curso el 25 de octubre tras un problema en el pubis
+              - paragraph [ref=e1897]:
+                - link "Carlos Nieto" [ref=e1899] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/carlos-nieto-5589.html
+              - list [ref=e1901]:
+                - listitem [ref=e1902]:
+                  - link "El Athletic organizará un nuevo entrenamiento a puerta abierta el próximo lunes 23 de noviembre" [ref=e1903] [cursor=pointer]:
+                    - /url: /athletic/athletic-organizara-nuevo-entrenamiento-puertas-abiertas-proximo-20261116132110-nt.html
+    - generic [ref=e1909]:
+      - paragraph [ref=e1913]: Vivir
+      - generic [ref=e1914]:
+        - generic [ref=e1916]:
+          - article [ref=e1918]:
+            - figure [ref=e1919]:
+              - link [ref=e1920] [cursor=pointer]:
+                - /url: /vivir/tendencias/hija-deberia-usar-crema-evitar-efecto-coctel-20261117000150-ntrc.html
+                - img "Por qué tu hija no debería usar tu crema (y cómo evitar el 'efecto cóctel')" [ref=e1921]
+            - generic [ref=e1922]:
+              - heading [level=2] [ref=e1923]:
+                - link "Por qué tu hija no debería usar tu crema (y cómo evitar el 'efecto cóctel')" [ref=e1924] [cursor=pointer]:
+                  - /url: /vivir/tendencias/hija-deberia-usar-crema-evitar-efecto-coctel-20261117000150-ntrc.html
+              - paragraph [ref=e1925]:
+                - link "Ivia Ugalde" [ref=e1927] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/ivia-ugalde-1693.html
+          - article [ref=e1929]:
+            - figure [ref=e1930]:
+              - link [ref=e1931] [cursor=pointer]:
+                - /url: /vivir/habitos/ocho-pasos-saber-actuar-tras-caida-20261116161029-ntrc.html
+                - img "Ocho pasos para saber cómo actuar tras una caída" [ref=e1932]
+            - generic [ref=e1933]:
+              - heading [level=2] [ref=e1934]:
+                - link "Ocho pasos para saber cómo actuar tras una caída" [ref=e1935] [cursor=pointer]:
+                  - /url: /vivir/habitos/ocho-pasos-saber-actuar-tras-caida-20261116161029-ntrc.html
+              - paragraph [ref=e1936]:
+                - link "Ivia Ugalde" [ref=e1938] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/ivia-ugalde-1693.html
+        - generic [ref=e1940]:
+          - article [ref=e1942]:
+            - figure [ref=e1943]:
+              - link [ref=e1944] [cursor=pointer]:
+                - /url: /vivir/tecnologia/threads-cumple-anos-verdad-gran-rival-20261110000421-ntrc.html
+                - 'img "Threads cumple 3 años: ¿es de verdad el gran rival de X?" [ref=e1945]'
+            - generic [ref=e1946]:
+              - heading [level=2] [ref=e1947]:
+                - 'link "Threads cumple 3 años: ¿es de verdad el gran rival de X?" [ref=e1948] [cursor=pointer]':
+                  - /url: /vivir/tecnologia/threads-cumple-anos-verdad-gran-rival-20261110000421-ntrc.html
+              - paragraph [ref=e1949]:
+                - link "José Carlos Castillo" [ref=e1951] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/jose-carlos-castillo-2217.html
+          - article [ref=e1953]:
+            - figure [ref=e1954]:
+              - link [ref=e1955] [cursor=pointer]:
+                - /url: /vivir/tecnologia/ciberdelincuentes-van-coche-20261115000610-ntrc.html
+                - img "Los ciberdelincuentes van ahora a por tu coche" [ref=e1956]
+            - generic [ref=e1957]:
+              - paragraph [ref=e1958]: Vivir
+              - heading [level=2] [ref=e1959]:
+                - link "Los ciberdelincuentes van ahora a por tu coche" [ref=e1960] [cursor=pointer]:
+                  - /url: /vivir/tecnologia/ciberdelincuentes-van-coche-20261115000610-ntrc.html
+              - paragraph [ref=e1961]:
+                - link "José Carlos Castillo" [ref=e1963] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/jose-carlos-castillo-2217.html
+    - generic [ref=e1968]:
+      - paragraph [ref=e1972]: Cultura
+      - generic [ref=e1976]:
+        - generic [ref=e1978]:
+          - article [ref=e1980]:
+            - figure "Patti Smith actúa el viernes 18 de junio." [ref=e1981]:
+              - link [ref=e1982] [cursor=pointer]:
+                - /url: /festivales/azkena-rock/conoce-cartel-dias-azkena-rock-festival-20261117095941-nt.html
+                - img "Patti Smith actúa el viernes 18 de junio." [ref=e1983]
+              - generic [aria-hidden] [ref=e1984]: Patti Smith actúa el viernes 18 de junio.
+            - generic [ref=e1985]:
+              - heading [level=2] [ref=e1986]:
+                - link "Así queda el cartel por días del Azkena Rock Festival para su 25 aniversario" [ref=e1987] [cursor=pointer]:
+                  - /url: /festivales/azkena-rock/conoce-cartel-dias-azkena-rock-festival-20261117095941-nt.html
+              - paragraph [ref=e1988]: La cita imprescindible del rock internacional cuenta con Patti Smith y Wilco como cabezas de cartel del viernes 18 de junio en Mendizabala
+              - paragraph [ref=e1989]: Ramón Albertus
+          - article [ref=e1991]:
+            - generic [ref=e1992]:
+              - paragraph [ref=e1993]: Historia visual
+              - heading [level=2] [ref=e1994]:
+                - link "¿Cuál es el mejor final de la historia del cine? Vota y envía sugerencias" [ref=e1995] [cursor=pointer]:
+                  - /url: /culturas/cine/mejores-finales-historia-cine-vota-seleccion-envianos-20261115001719-nt.html
+              - paragraph [ref=e1996]:
+                - generic [ref=e1997]:
+                  - link "Óscar Beltrán de Otálora," [ref=e1998] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/oscar-beltran-de-otalora-4948.html
+                  - link "Anartz Madariaga y" [ref=e1999] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/anartz-madariaga-5359.html
+                  - text: Tanya Aguilera
+        - generic [ref=e2001]:
+          - article [ref=e2003]:
+            - figure [ref=e2004]:
+              - link [ref=e2005] [cursor=pointer]:
+                - /url: /gente-estilo/salen-imagenes-gerard-depardieu-toca-manera-inapropiada-20261116174417-nt.html
+                - img "Sale el vídeo en el que Gérard Depardieu toca de manera inapropiada a una figurante en un rodaje" [ref=e2006]
+            - generic [ref=e2007]:
+              - heading [level=2] [ref=e2008]:
+                - link "Sale el vídeo en el que Gérard Depardieu toca de manera inapropiada a una figurante en un rodaje" [ref=e2009] [cursor=pointer]:
+                  - /url: /gente-estilo/salen-imagenes-gerard-depardieu-toca-manera-inapropiada-20261116174417-nt.html
+              - paragraph [ref=e2010]:
+                - link "Juanma Mallo" [ref=e2012] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/juanma-mallo-90.html
+          - article [ref=e2014]:
+            - figure [ref=e2015]:
+              - link [ref=e2016] [cursor=pointer]:
+                - /url: /culturas/guerrillera-marta-minujin-arma-menesunda-reina-sofia-20261117155935-ntrc.html
+                - img "Portal de neón que da acceso a 'La Menesunda', la instalción de Marta Minujín" [ref=e2017]
+            - generic [ref=e2018]:
+              - paragraph [ref=e2019]: Arte
+              - heading [level=2] [ref=e2020]:
+                - link "La guerrillera Marta Minujín arma 'La Menesunda' en el Reina Sofía" [ref=e2021] [cursor=pointer]:
+                  - /url: /culturas/guerrillera-marta-minujin-arma-menesunda-reina-sofia-20261117155935-ntrc.html
+              - paragraph [ref=e2022]: El museo exhibe por primera vez en España la mítica instalación inmersiva creada en 1965 por la disruptiva artista argentina, ganadora del premio Velázquez
+              - paragraph [ref=e2023]:
+                - link "Miguel Lorenci" [ref=e2025] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/miguel-lorenci-138.html
+                - text: Madrid
+    - generic [ref=e2031]:
+      - generic [ref=e2033]:
+        - paragraph [ref=e2035]:
+          - link [ref=e2036] [cursor=pointer]:
+            - /url: https://empresas.elcorreo.com#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+            - img "Logo local digital kit" [ref=e2038]
+            - text: Empresas locales de confianza
+        - paragraph [ref=e2040]: ¿Quieres aparecer aquí? Llámanos al 944 287 200
+      - generic [ref=e2042]:
+        - list [ref=e2044]:
+          - listitem [ref=e2045]:
+            - article [ref=e2046]:
+              - figure [ref=e2047]:
+                - link [ref=e2048] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/puertas-ventanas-persianas-y-cerramientos/ventanas-pablo_2000.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Ventanas Pablo" [ref=e2049]
+              - generic [ref=e2050]:
+                - paragraph [ref=e2051]: Reformas y reparaciones
+                - paragraph [ref=e2052]:
+                  - link "Ventanas Pablo" [ref=e2053] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/puertas-ventanas-persianas-y-cerramientos/ventanas-pablo_2000.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2054]:
+                  - link "Web" [ref=e2055] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/puertas-ventanas-persianas-y-cerramientos/ventanas-pablo_2000.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846643875"
+          - listitem [ref=e2056]:
+            - article [ref=e2057]:
+              - figure [ref=e2058]:
+                - link [ref=e2059] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/sagarminaga-abogados_842.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Sagarminaga Abogados" [ref=e2060]
+              - generic [ref=e2061]:
+                - paragraph [ref=e2062]: Servicios profesionales
+                - paragraph [ref=e2063]:
+                  - link "Sagarminaga Abogados" [ref=e2064] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/sagarminaga-abogados_842.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2065]:
+                  - link "Web" [ref=e2066] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/sagarminaga-abogados_842.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846643767"
+          - listitem [ref=e2067]:
+            - article [ref=e2068]:
+              - figure [ref=e2069]:
+                - link [ref=e2070] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/basauri/salud/clinicas-dentales/clinica-dental-hamar_2541.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Clínica Dental Hamar" [ref=e2071]
+              - generic [ref=e2072]:
+                - paragraph [ref=e2073]: Salud
+                - paragraph [ref=e2074]:
+                  - link "Clínica Dental Hamar" [ref=e2075] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/basauri/salud/clinicas-dentales/clinica-dental-hamar_2541.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2076]:
+                  - link "Web" [ref=e2077] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/basauri/salud/clinicas-dentales/clinica-dental-hamar_2541.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846643895"
+          - listitem [ref=e2078]:
+            - article [ref=e2079]:
+              - figure [ref=e2080]:
+                - link [ref=e2081] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/salud/centros-medicos/biziondo_2646.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Biziondo" [ref=e2082]
+              - generic [ref=e2083]:
+                - paragraph [ref=e2084]: Salud
+                - paragraph [ref=e2085]:
+                  - link "Biziondo" [ref=e2086] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/salud/centros-medicos/biziondo_2646.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2087]:
+                  - link "Web" [ref=e2088] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/salud/centros-medicos/biziondo_2646.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "946941347"
+          - listitem [ref=e2089]:
+            - article [ref=e2090]:
+              - figure [ref=e2091]:
+                - link [ref=e2092] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/publicidad-comunicacion-artes-graficas/artes-graficas/impresion-dos54_2197.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Impresión Dos54" [ref=e2093]
+              - generic [ref=e2094]:
+                - paragraph [ref=e2095]: Publicidad, Comunicación, Artes gráficas
+                - paragraph [ref=e2096]:
+                  - link "Impresión Dos54" [ref=e2097] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/publicidad-comunicacion-artes-graficas/artes-graficas/impresion-dos54_2197.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2098]:
+                  - link "Web" [ref=e2099] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/publicidad-comunicacion-artes-graficas/artes-graficas/impresion-dos54_2197.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "944685064"
+          - listitem [ref=e2100]:
+            - article [ref=e2101]:
+              - figure [ref=e2102]:
+                - link [ref=e2103] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/loiu/reformas-y-reparaciones/fachadas-y-trabajos-verticales/bilbao-vertical_2489.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Bilbao Vertical" [ref=e2104]
+              - generic [ref=e2105]:
+                - paragraph [ref=e2106]: Reformas y reparaciones
+                - paragraph [ref=e2107]:
+                  - link "Bilbao Vertical" [ref=e2108] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/loiu/reformas-y-reparaciones/fachadas-y-trabajos-verticales/bilbao-vertical_2489.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2109]:
+                  - link "Web" [ref=e2110] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/loiu/reformas-y-reparaciones/fachadas-y-trabajos-verticales/bilbao-vertical_2489.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644352"
+          - listitem [ref=e2111]:
+            - article [ref=e2112]:
+              - figure [ref=e2113]:
+                - link [ref=e2114] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-industriales/gestion-de-residuos/desatascos-santutxu_754.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Desatascos Santutxu" [ref=e2115]
+              - generic [ref=e2116]:
+                - paragraph [ref=e2117]: Servicios industriales
+                - paragraph [ref=e2118]:
+                  - link "Desatascos Santutxu" [ref=e2119] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-industriales/gestion-de-residuos/desatascos-santutxu_754.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2120]:
+                  - link "Web" [ref=e2121] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-industriales/gestion-de-residuos/desatascos-santutxu_754.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644254"
+          - listitem [ref=e2122]:
+            - article [ref=e2123]:
+              - figure [ref=e2124]:
+                - link [ref=e2125] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/empresas-de-limpieza/limpieza-de-chimeneas-jose-manuel_490.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Limpieza de Chimeneas José Manuel" [ref=e2126]
+              - generic [ref=e2127]:
+                - paragraph [ref=e2128]: Servicios profesionales
+                - paragraph [ref=e2129]:
+                  - link "Limpieza de Chimeneas José Manuel" [ref=e2130] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/empresas-de-limpieza/limpieza-de-chimeneas-jose-manuel_490.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2131]:
+                  - link "Web" [ref=e2132] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/empresas-de-limpieza/limpieza-de-chimeneas-jose-manuel_490.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644240"
+          - listitem [ref=e2133]:
+            - article [ref=e2134]:
+              - figure [ref=e2135]:
+                - link [ref=e2136] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/electricistas/tecnelas_1008.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Tecnelas" [ref=e2137]
+              - generic [ref=e2138]:
+                - paragraph [ref=e2139]: Reformas y reparaciones
+                - paragraph [ref=e2140]:
+                  - link "Tecnelas" [ref=e2141] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/electricistas/tecnelas_1008.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2142]:
+                  - link "Web" [ref=e2143] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/electricistas/tecnelas_1008.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644279"
+          - listitem [ref=e2144]:
+            - article [ref=e2145]:
+              - figure [ref=e2146]:
+                - link [ref=e2147] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/amorebieta-etxano/comercios/vivero/lurgorri-zornotza_2771.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Lurgorri Zornotza" [ref=e2148]
+              - generic [ref=e2149]:
+                - paragraph [ref=e2150]: Comercios
+                - paragraph [ref=e2151]:
+                  - link "Lurgorri Zornotza" [ref=e2152] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/amorebieta-etxano/comercios/vivero/lurgorri-zornotza_2771.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2153]:
+                  - link "Web" [ref=e2154] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/amorebieta-etxano/comercios/vivero/lurgorri-zornotza_2771.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644356"
+          - listitem [ref=e2155]:
+            - article [ref=e2156]:
+              - figure [ref=e2157]:
+                - link [ref=e2158] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/reig-beamonte-abogados_641.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Reig Beamonte Abogados" [ref=e2159]
+              - generic [ref=e2160]:
+                - paragraph [ref=e2161]: Servicios profesionales
+                - paragraph [ref=e2162]:
+                  - link "Reig Beamonte Abogados" [ref=e2163] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/reig-beamonte-abogados_641.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2164]:
+                  - link "Web" [ref=e2165] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-profesionales/abogados/reig-beamonte-abogados_641.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: 944 683 720
+          - listitem [ref=e2166]:
+            - article [ref=e2167]:
+              - figure [ref=e2168]:
+                - link [ref=e2169] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/otros-servicios/subastas/sala-moyua-de-brancas_2924.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Sala Moyua de Brancas" [ref=e2170]
+              - generic [ref=e2171]:
+                - paragraph [ref=e2172]: Otros servicios
+                - paragraph [ref=e2173]:
+                  - link "Sala Moyua de Brancas" [ref=e2174] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/otros-servicios/subastas/sala-moyua-de-brancas_2924.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2175]:
+                  - link "Web" [ref=e2176] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/otros-servicios/subastas/sala-moyua-de-brancas_2924.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "944239600"
+          - listitem [ref=e2177]:
+            - article [ref=e2178]:
+              - figure [ref=e2179]:
+                - link [ref=e2180] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/basauri/reformas-y-reparaciones/toldos/norsombra_1799.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Norsombra" [ref=e2181]
+              - generic [ref=e2182]:
+                - paragraph [ref=e2183]: Reformas y reparaciones
+                - paragraph [ref=e2184]:
+                  - link "Norsombra" [ref=e2185] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/basauri/reformas-y-reparaciones/toldos/norsombra_1799.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2186]:
+                  - link "Web" [ref=e2187] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/basauri/reformas-y-reparaciones/toldos/norsombra_1799.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846643869"
+          - listitem [ref=e2188]:
+            - article [ref=e2189]:
+              - figure [ref=e2190]:
+                - link [ref=e2191] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/climatizacion-gas-calderas/berotek-_1983.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Berotek" [ref=e2192]
+              - generic [ref=e2193]:
+                - paragraph [ref=e2194]: Reformas y reparaciones
+                - paragraph [ref=e2195]:
+                  - link "Berotek" [ref=e2196] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/climatizacion-gas-calderas/berotek-_1983.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2197]:
+                  - link "Web" [ref=e2198] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/reformas-y-reparaciones/climatizacion-gas-calderas/berotek-_1983.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "944685427"
+          - listitem [ref=e2199]:
+            - article [ref=e2200]:
+              - figure [ref=e2201]:
+                - link [ref=e2202] [cursor=pointer]:
+                  - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-para-el-hogar/calderas/servicio-tecnico-arnaiz_1209.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - img "Servicio Técnico Arnaiz" [ref=e2203]
+              - generic [ref=e2204]:
+                - paragraph [ref=e2205]: Servicios para el hogar
+                - paragraph [ref=e2206]:
+                  - link "Servicio Técnico Arnaiz" [ref=e2207] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-para-el-hogar/calderas/servicio-tecnico-arnaiz_1209.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                - paragraph [ref=e2208]:
+                  - link "Web" [ref=e2209] [cursor=pointer]:
+                    - /url: https://empresas.elcorreo.com/bizkaia/bilbao/servicios-para-el-hogar/calderas/servicio-tecnico-arnaiz_1209.html#utm_source=elcorreo&utm_medium=mod&utm_term=elcorreo-mod-2c&utm_content=2c&utm_campaign=ldk
+                  - text: "846644288"
+        - button
+        - button [ref=e2210] [cursor=pointer]
+    - generic [ref=e2215]:
+      - generic [ref=e2216]:
+        - generic [ref=e2217]:
+          - paragraph [ref=e2221]:
+            - link "GPS" [ref=e2222] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/planes/
+          - generic [ref=e2223]:
+            - article [ref=e2225]:
+              - figure [ref=e2226]:
+                - link [ref=e2227] [cursor=pointer]:
+                  - /url: /planes/rutas/rutas-alava/buzon-buzon-toca-20261113112646-nt.html
+                  - img "Cumbre del Burbona Oriental con su buzón en forma de platillo volante." [ref=e2228]
+              - generic [ref=e2229]:
+                - paragraph [ref=e2230]: GPS | Gorbeia Parke Naturala
+                - heading [level=2] [ref=e2231]:
+                  - link "Ruta por los buzones más curiosos en el Parque Natural del Gorbeia" [ref=e2232] [cursor=pointer]:
+                    - /url: /planes/rutas/rutas-alava/buzon-buzon-toca-20261113112646-nt.html
+                - paragraph [ref=e2233]:
+                  - link "Iratxe López" [ref=e2235] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/iratxe-lopez-3308.html
+            - list [ref=e2237]:
+              - listitem [ref=e2238]:
+                - article [ref=e2239]:
+                  - generic [ref=e2240]:
+                    - heading [level=2] [ref=e2241]:
+                      - 'link "Ni California ni Canadá: el segundo bosque de secuoyas más grande del mundo está a un paso de Bilbao" [ref=e2242] [cursor=pointer]':
+                        - /url: /planes/california-canada-segundo-bosque-secuoyas-grande-mundo-20261113004009-nt.html
+                    - paragraph [ref=e2243]:
+                      - link "Pablo Ariza Martín" [ref=e2245] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/pablo-ariza-martin-4249.html
+              - listitem [ref=e2246]:
+                - article [ref=e2247]:
+                  - generic [ref=e2248]:
+                    - heading [level=2] [ref=e2249]:
+                      - link "Ruta guiada por un rincón de Bizkaia que conserva algunos de los caseríos más antiguos del patrimonio vasco" [ref=e2250] [cursor=pointer]:
+                        - /url: /planes/ruta-guiada-rincon-bizkaia-conserva-caserios-antiguos-20261113174517-nt.html
+                    - paragraph [ref=e2251]:
+                      - link "Iratxe López" [ref=e2253] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/iratxe-lopez-3308.html
+              - listitem [ref=e2254]:
+                - article [ref=e2255]:
+                  - generic [ref=e2256]:
+                    - heading [level=2] [ref=e2257]:
+                      - link "Un menú diario de categoría a un precio apañado con vistas a la Ría" [ref=e2258] [cursor=pointer]:
+                        - /url: /jantour/restaurantes/menu-diario-categoria-precio-apanado-vistas-ria-20261107083045-nt.html
+                    - paragraph [ref=e2259]:
+                      - link "Txema Soria" [ref=e2261] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/txema-soria-3295.html
+        - generic [ref=e2262]:
+          - paragraph [ref=e2266]:
+            - link "Gente & TV" [ref=e2267] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/gente-estilo/
+          - generic [ref=e2268]:
+            - article [ref=e2270]:
+              - figure [ref=e2271]:
+                - link [ref=e2272] [cursor=pointer]:
+                  - /url: /gente-estilo/descuido-ana-rosa-quintana-microfono-abierto-criticaba-20261117125851-nt.html
+                  - 'img "El descuido de Ana Rosa Quintana con el micrófono abierto cuando criticaba a Pedro Sánchez: «¿El taco ha salido?»" [ref=e2273]'
+              - generic [ref=e2274]:
+                - heading [level=2] [ref=e2275]:
+                  - 'link "El descuido de Ana Rosa Quintana con el micrófono abierto cuando criticaba a Pedro Sánchez: «¿El taco ha salido?»" [ref=e2276] [cursor=pointer]':
+                    - /url: /gente-estilo/descuido-ana-rosa-quintana-microfono-abierto-criticaba-20261117125851-nt.html
+                - paragraph [ref=e2277]: G. C.
+            - list [ref=e2279]:
+              - listitem [ref=e2280]:
+                - article [ref=e2281]:
+                  - generic [ref=e2282]:
+                    - heading [level=2] [ref=e2283]:
+                      - link "Mbappé, de potes y comida por Durango" [ref=e2284] [cursor=pointer]:
+                        - /url: /bizkaia/mbappe-potes-durango-ester-exposito-20261116181459-nt.html
+                    - paragraph [ref=e2285]:
+                      - link "Javier García Legorburu" [ref=e2287] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/javier-garcia-legorburu-5791.html
+                      - text: Durango
+              - listitem [ref=e2288]:
+                - article [ref=e2289]:
+                  - generic [ref=e2290]:
+                    - heading [level=2] [ref=e2291]:
+                      - link "Un surrealista intercambio de parejas pone fin a 'La isla de las tentaciones'" [ref=e2292] [cursor=pointer]:
+                        - /url: /gente-estilo/surrealista-intercambio-parejas-poner-fin-isla-tentaciones-20261117081744-nt.html
+                    - paragraph [ref=e2293]:
+                      - link "Alain Mateos" [ref=e2295] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/alain-mateos-6643.html
+              - listitem [ref=e2296]:
+                - article [ref=e2297]:
+                  - generic [ref=e2298]:
+                    - heading [level=2] [ref=e2299]:
+                      - link "Belén Esteban regresa a la casa de 'Gran Hermano VIP' en el intento de Telecinco de recuperar su reality estrella" [ref=e2300] [cursor=pointer]:
+                        - /url: /culturas/tv/belen-esteban-regresa-casa-gran-hermano-vip-20261117000014-ntrc.html
+                    - paragraph [ref=e2301]: Pedro Pérez Bozal Tres Cantos (Comunidad de Madrid)
+      - generic [ref=e2302]:
+        - generic [ref=e2303]:
+          - paragraph [ref=e2307]:
+            - link "Jantour" [ref=e2308] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/jantour/
+          - list [ref=e2312]:
+            - listitem [ref=e2313]:
+              - article [ref=e2314]:
+                - generic [ref=e2315]:
+                  - heading [level=2] [ref=e2316]:
+                    - link "Dos menús y una extensa carta para disfrutar a la mesa de uno de los primeros mexicanos de Bilbao" [ref=e2317] [cursor=pointer]:
+                      - /url: /jantour/restaurantes/primeros-mexicanos-bilbao-20261114004623-nt.html
+                  - paragraph [ref=e2318]:
+                    - link "Txema Soria" [ref=e2320] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/autor/txema-soria-3295.html
+            - listitem [ref=e2321]:
+              - article [ref=e2322]:
+                - generic [ref=e2323]:
+                  - heading [level=2] [ref=e2324]:
+                    - link "El 'Cheers' bilbaíno se esconde en un rincón de la galería Ercilla" [ref=e2325] [cursor=pointer]:
+                      - /url: /jantour/restaurantes/cheers-bilbaino-esconde-rincon-galeria-ercilla-20261114005051-nt.html
+                  - paragraph [ref=e2326]:
+                    - link "Guillermo Elejabeitia" [ref=e2328] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/autor/guillermo-elejabeitia-6608.html
+            - listitem [ref=e2329]:
+              - article [ref=e2330]:
+                - generic [ref=e2331]:
+                  - heading [level=2] [ref=e2332]:
+                    - link "Los 21 pintxos de Bizkaia que buscan coronarse como el mejor de Euskadi" [ref=e2333] [cursor=pointer]:
+                      - /url: /jantour/pintxos-bizkaia-buscan-coronarse-mejor-euskadi-20261114163509-nt.html
+                  - paragraph [ref=e2334]:
+                    - link "Silvia Osorio" [ref=e2336] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/autor/silvia-osorio-3311.html
+        - generic [ref=e2337]:
+          - paragraph [ref=e2341]:
+            - link "Ciencia & Tecnología" [ref=e2342] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/ciencia/
+          - generic [ref=e2343]:
+            - article [ref=e2345]:
+              - figure [ref=e2346]:
+                - link [ref=e2347] [cursor=pointer]:
+                  - /url: /tecnologia/moviles/movil-redondo-sobre-fotografia-mejor-peor-vivo-20261113182944-nt.html
+                  - 'img "Un móvil redondo, sobre todo en fotografía: lo mejor y lo peor del Vivo 500 Pro Max en un vistazo" [ref=e2348]'
+              - generic [ref=e2349]:
+                - heading [level=2] [ref=e2350]:
+                  - 'link "Un móvil redondo, sobre todo en fotografía: lo mejor y lo peor del Vivo 500 Pro Max en un vistazo" [ref=e2351] [cursor=pointer]':
+                    - /url: /tecnologia/moviles/movil-redondo-sobre-fotografia-mejor-peor-vivo-20261113182944-nt.html
+                - paragraph [ref=e2352]:
+                  - link "Iñaki Juez" [ref=e2354] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/inaki-juez-85.html
+            - list [ref=e2356]:
+              - listitem [ref=e2357]:
+                - article [ref=e2358]:
+                  - generic [ref=e2359]:
+                    - heading [level=2] [ref=e2360]:
+                      - link "La UE concluye que el sistema de recomendaciones de TikTok infringe la ley digital europea" [ref=e2361] [cursor=pointer]:
+                        - /url: /economia/bruselas-concluye-forma-preliminar-sistema-recomendaciones-tiktok-20261106120439-ntrc.html
+                    - paragraph [ref=e2362]:
+                      - link "Olatz Hernández" [ref=e2364] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/olatz-hernandez-2344.html
+              - listitem [ref=e2365]:
+                - article [ref=e2366]:
+                  - generic [ref=e2367]:
+                    - heading [level=2] [ref=e2368]:
+                      - link "224 investigadores de la EHU, entre los más influyentes del mundo" [ref=e2369] [cursor=pointer]:
+                        - /url: /sociedad/ciencia/224-investigadores-ehu-influyentes-mundo-20261105172211-nt.html
+                    - paragraph [ref=e2370]:
+                      - link "Julio Arrieta" [ref=e2372] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/julio-arrieta-92.html
+              - listitem [ref=e2373]:
+                - article [ref=e2374]:
+                  - generic [ref=e2375]:
+                    - heading [level=2] [ref=e2376]:
+                      - 'link "20 minutos para robar 6.300 millones: así fue el mayor atraco digital de la historia" [ref=e2377] [cursor=pointer]':
+                        - /url: /sociedad/minutos-robar-6300-millones-mayor-atraco-digital-20261102155710-nt.html
+                    - paragraph [ref=e2378]:
+                      - link "Jon Garay" [ref=e2380] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/jon-garay-88.html
+    - generic [ref=e2385]:
+      - generic [ref=e2386]:
+        - generic [ref=e2387]:
+          - paragraph [ref=e2391]:
+            - link "Bizkaia Dmoda" [ref=e2392] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/bizkaiadmoda/
+          - generic [ref=e2393]:
+            - article [ref=e2395]:
+              - figure [ref=e2396]:
+                - link "Alejandro, el artista que transforma las calles de Bilbao en obras de arte" [ref=e2397] [cursor=pointer]:
+                  - /url: /bizkaiadmoda/moda/alejandro-artista-transforma-calles-bilbao-obras-arte-20261116134845-nt.html
+                  - img "Alejandro, el artista que transforma las calles de Bilbao en obras de arte" [ref=e2398]
+                  - paragraph [ref=e2400]
+              - generic [ref=e2407]:
+                - paragraph [ref=e2408]: Bizkaia Dmoda
+                - heading [level=2] [ref=e2409]:
+                  - link "Alejandro, el artista que transforma las calles bilbaínas en obras de arte" [ref=e2410] [cursor=pointer]:
+                    - /url: /bizkaiadmoda/moda/alejandro-artista-transforma-calles-bilbao-obras-arte-20261116134845-nt.html
+                - paragraph [ref=e2411]:
+                  - link "Luis Gómez" [ref=e2413] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/luis-gomez-183.html
+            - list [ref=e2415]:
+              - listitem [ref=e2416]:
+                - article [ref=e2417]:
+                  - generic [ref=e2418]:
+                    - heading [level=2] [ref=e2419]:
+                      - 'link "De Chanel a Loewe: Marta, experta en ropa vintage, abre una tienda en Bilbao" [ref=e2420] [cursor=pointer]':
+                        - /url: /bizkaiadmoda/moda/chanel-loewe-marta-experta-ropa-vintage-abre-nueva-tienda-bilbao-20261112192136-nt.html
+                    - paragraph [ref=e2421]:
+                      - link "Virginia Melchor" [ref=e2423] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/virginia-melchor-356.html
+              - listitem [ref=e2424]:
+                - article [ref=e2425]:
+                  - generic [ref=e2426]:
+                    - heading [level=2] [ref=e2427]:
+                      - link "La nueva vida de un caserío familiar de 1894 con vistas a San Juan de Gaztelugatxe" [ref=e2428] [cursor=pointer]:
+                        - /url: /bizkaiadmoda/moda/nueva-vida-caserio-familiar-1894-bermeo-vistas-san-juan-gaztelugatxe-20261112105934-nt.html
+                    - paragraph [ref=e2429]:
+                      - link "Silvia Andrés" [ref=e2431] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/silvia-andres-6539.html
+              - listitem [ref=e2432]:
+                - article [ref=e2433]:
+                  - generic [ref=e2434]:
+                    - heading [level=2] [ref=e2435]:
+                      - link "Kim Kardashian, de Marilyn Monroe a la enfermera de Louis Vuitton" [ref=e2436] [cursor=pointer]:
+                        - /url: /bizkaiadmoda/moda/kim-kardashian-marilyn-monroe-enfermera-louis-vuitton-20261117134416-nt.html
+                    - paragraph [ref=e2437]:
+                      - link "Gloria Salgado" [ref=e2439] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/gloria-salgado-109.html
+        - generic [ref=e2440]:
+          - paragraph [ref=e2444]: Sucesos
+          - generic [ref=e2445]:
+            - article [ref=e2447]:
+              - figure [ref=e2448]:
+                - link "Agentes de la Policía Nacional" [ref=e2449] [cursor=pointer]:
+                  - /url: /sociedad/muere-joven-tras-sufrir-heridas-arma-blanca-20261116083158-ntrc.html
+                  - img "Agentes de la Policía Nacional" [ref=e2450]
+                  - paragraph [ref=e2452]
+              - generic [ref=e2459]:
+                - heading [level=2] [ref=e2460]:
+                  - link "Detenida una joven de 22 años por matar presuntamente a puñaladas a su novio en un apartahotel de Madrid" [ref=e2461] [cursor=pointer]:
+                    - /url: /sociedad/muere-joven-tras-sufrir-heridas-arma-blanca-20261116083158-ntrc.html
+                - paragraph [ref=e2462]: C. P. S. Madrid
+            - list [ref=e2464]:
+              - listitem [ref=e2465]:
+                - article [ref=e2466]:
+                  - generic [ref=e2467]:
+                    - heading [level=2] [ref=e2468]:
+                      - link "Detenido en Euskadi el destinatario de dos cuadros procedentes de Colombia que contenían cocaína" [ref=e2469] [cursor=pointer]:
+                        - /url: /bizkaia/detenido-euskadi-destinatario-dos-cuadros-procedentes-colombia-20261113165955-nt.html
+                    - paragraph [ref=e2470]:
+                      - link "Juanma Mallo" [ref=e2472] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/juanma-mallo-90.html
+              - listitem [ref=e2473]:
+                - article [ref=e2474]:
+                  - generic [ref=e2475]:
+                    - heading [level=2] [ref=e2476]:
+                      - link "Prisión por apuñalar a su hijo en el pecho en Málaga tras una discusión" [ref=e2477] [cursor=pointer]:
+                        - /url: /sociedad/prision-apunalar-hijo-pecho-nueva-malaga-tras-20261112092528-ntrc.html
+                    - paragraph [ref=e2478]: Irene Quirante Málaga
+              - listitem [ref=e2479]:
+                - article [ref=e2480]:
+                  - generic [ref=e2481]:
+                    - heading [level=2] [ref=e2482]:
+                      - link "Muere un niño de cuatro años en Granada por posible ahogamiento en una balsa de agua" [ref=e2483] [cursor=pointer]:
+                        - /url: /sociedad/muere-nino-cuatro-anos-granada-posible-ahogamiento-20261112190504-ntrc.html
+                    - paragraph [ref=e2484]: Laura Velasco Granada
+      - generic [ref=e2485]:
+        - generic [ref=e2486]:
+          - paragraph [ref=e2490]:
+            - link "Territorios" [ref=e2491] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/culturas/territorios/
+          - generic [ref=e2492]:
+            - article [ref=e2494]:
+              - figure [ref=e2495]:
+                - link [ref=e2496] [cursor=pointer]:
+                  - /url: /culturas/territorios/enterrar-persona-dignidad-dano-20261114210030-nt.html
+                  - img "Alana S. Portero, en el Casco Viejo de Bilbao durante la presentación de su novela." [ref=e2497]
+              - generic [ref=e2498]:
+                - paragraph [ref=e2499]: Alana S.Portero | Escritora
+                - heading [level=2] [ref=e2500]:
+                  - link "«Enterrar a una persona con dignidad no le hace daño a nadie»" [ref=e2501] [cursor=pointer]:
+                    - /url: /culturas/territorios/enterrar-persona-dignidad-dano-20261114210030-nt.html
+                - paragraph [ref=e2502]:
+                  - link "Elena Sierra" [ref=e2504] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/elena-sierra-1496.html
+            - list [ref=e2506]:
+              - listitem [ref=e2507]:
+                - article [ref=e2508]:
+                  - generic [ref=e2509]:
+                    - heading [level=2] [ref=e2510]:
+                      - link "Marta Borraz o novelar el VIH" [ref=e2511] [cursor=pointer]:
+                        - /url: /culturas/territorios/marta-borraz-novelar-vih-20261114161832-nt.html
+                    - paragraph [ref=e2512]:
+                      - link "Iñaki Ezkerra" [ref=e2514] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/inaki-ezkerra-963.html
+              - listitem [ref=e2515]:
+                - article [ref=e2516]:
+                  - generic [ref=e2517]:
+                    - heading [level=2] [ref=e2518]:
+                      - link "El eco de las voces y las frondas" [ref=e2519] [cursor=pointer]:
+                        - /url: /culturas/territorios/falla-eco-voces-frondas-20261114202835-nt.html
+                    - paragraph [ref=e2520]:
+                      - link "Asier Vallejo Ugarte" [ref=e2522] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/asier-vallejo-ugarte-5414.html
+              - listitem [ref=e2523]:
+                - article [ref=e2524]:
+                  - generic [ref=e2525]:
+                    - heading [level=2] [ref=e2526]:
+                      - link "Ahanzturaren erabakia" [ref=e2527] [cursor=pointer]:
+                        - /url: /zurekin/ahanzturaren-erabakia-20261113074449-nt.html
+                    - paragraph [ref=e2528]:
+                      - link "Maite López Las Heras" [ref=e2530] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/maite-lopez-las-heras-7918.html
+        - generic [ref=e2531]:
+          - paragraph [ref=e2535]:
+            - link "Zurekin" [ref=e2536] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/zurekin/
+          - generic [ref=e2537]:
+            - article [ref=e2539]:
+              - figure [ref=e2540]:
+                - link [ref=e2541] [cursor=pointer]:
+                  - /url: /zurekin/julio-sotok-irabazi-azken-finalaurrekoa-eta-bigarren-20261116095756-nt.html
+                  - img "Julio Sotok irabazi du azken finalaurrekoa eta bigarren itzuliko saioak osatu dira" [ref=e2542]
+              - generic [ref=e2543]:
+                - paragraph [ref=e2544]: Euskal Herriko Bertsolari Txapelketa
+                - heading [level=2] [ref=e2545]:
+                  - link "Julio Sotok irabazi du azken finalaurrekoa eta bigarren itzuliko saioak osatu dira" [ref=e2546] [cursor=pointer]:
+                    - /url: /zurekin/julio-sotok-irabazi-azken-finalaurrekoa-eta-bigarren-20261116095756-nt.html
+                - paragraph [ref=e2547]:
+                  - link "Jan Echevarría" [ref=e2549] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/autor/jan-echevarria-162.html
+            - list [ref=e2551]:
+              - listitem [ref=e2552]:
+                - article [ref=e2553]:
+                  - generic [ref=e2554]:
+                    - heading [level=2] [ref=e2555]:
+                      - link "'Euskara Tratuak' enpresetan, ohitura berriak sortzeko" [ref=e2556] [cursor=pointer]:
+                        - /url: /zurekin/euskara-tratuak-enpresetan-ohitura-berriak-sortzeko-20261116114521-nt.html
+                    - paragraph [ref=e2557]: Zurekin
+              - listitem [ref=e2558]:
+                - article [ref=e2559]:
+                  - generic [ref=e2560]:
+                    - heading [level=2] [ref=e2561]:
+                      - link "Doncic eta 40 puntuak" [ref=e2562] [cursor=pointer]:
+                        - /url: /zurekin/doncic-puntuko-erritmoan-partidako-20261110093306-nt.html
+                    - paragraph [ref=e2563]:
+                      - link "Sergio Eguía" [ref=e2565] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/sergio-eguia-163.html
+              - listitem [ref=e2566]:
+                - article [ref=e2567]:
+                  - generic [ref=e2568]:
+                    - heading [level=2] [ref=e2569]:
+                      - link "Euskal poesiaren egoera" [ref=e2570] [cursor=pointer]:
+                        - /url: /zurekin/jon-kortazar-euskal-poesiaren-egoera-20261011163107-nt.html
+                    - paragraph [ref=e2571]:
+                      - link "Jon Kortazar" [ref=e2573] [cursor=pointer]:
+                        - /url: https://www.elcorreo.com/autor/jon-kortazar-1497.html
+    - generic [ref=e2577]:
+      - generic [ref=e2578]:
+        - paragraph [ref=e2582]:
+          - link "Pantallas" [ref=e2583] [cursor=pointer]:
+            - /url: /pantallas/
+        - generic [ref=e2584]:
+          - article [ref=e2586]:
+            - figure [ref=e2587]:
+              - link "Robert Pattinson, en la imagen promocional como el agente 007." [ref=e2588] [cursor=pointer]:
+                - /url: /pantallas/cine/robert-pattinson-nuevo-james-bond-20261116162205-ntrc.html
+                - img "Robert Pattinson, en la imagen promocional como el agente 007." [ref=e2589]
+                - paragraph [ref=e2591]
+            - generic [ref=e2598]:
+              - heading [level=2] [ref=e2599]:
+                - link "Robert Pattinson será el nuevo James Bond" [ref=e2600] [cursor=pointer]:
+                  - /url: /pantallas/cine/robert-pattinson-nuevo-james-bond-20261116162205-ntrc.html
+              - paragraph [ref=e2601]:
+                - link "Iker Cortés" [ref=e2603] [cursor=pointer]:
+                  - /url: https://www.elcorreo.com/autor/iker-cortes-110.html
+                - text: Madrid
+          - list [ref=e2605]:
+            - listitem [ref=e2606]:
+              - article [ref=e2607]:
+                - generic [ref=e2608]:
+                  - heading [level=2] [ref=e2609]:
+                    - link "El horror" [ref=e2610] [cursor=pointer]:
+                      - /url: /pantallas/series/boquerini-horror-20261116000531-ntrc.html
+                  - paragraph [ref=e2611]:
+                    - link "Boquerini ." [ref=e2613] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/autor/boquerini-950.html
+            - listitem [ref=e2614]:
+              - article [ref=e2615]:
+                - generic [ref=e2616]:
+                  - heading [level=2] [ref=e2617]:
+                    - 'link "''Palomas negras'' T2: Keira Knightley repite como madre ejemplar y agente letal" [ref=e2618] [cursor=pointer]':
+                      - /url: /pantallas/series/palomas-negras-keira-knightley-repite-madre-ejemplar-20261113005445-ntrc.html
+                  - paragraph [ref=e2619]:
+                    - link "Borja Crespo" [ref=e2621] [cursor=pointer]:
+                      - /url: https://www.elcorreo.com/autor/borja-crespo-955.html
+            - listitem [ref=e2622]:
+              - article [ref=e2623]:
+                - generic [ref=e2624]:
+                  - heading [level=2] [ref=e2625]:
+                    - 'link "Susana Abaitua: «De ''Infamia'' me atrajo que Emma fuera un personaje con muchas capas»" [ref=e2626] [cursor=pointer]':
+                      - /url: /pantallas/series/susana-abaitua-infamia-atrajo-emma-personaje-capas-20261115001126-ntrc.html
+                  - paragraph [ref=e2627]: Pedro Pérez Bozal Madrid
+      - generic [ref=e2628]:
+        - paragraph [ref=e2632]:
+          - link "Copiloto" [ref=e2633] [cursor=pointer]:
+            - /url: //motor/
+        - list [ref=e2637]:
+          - listitem [ref=e2638]:
+            - article [ref=e2639]:
+              - generic [ref=e2640]:
+                - heading [level=2] [ref=e2641]:
+                  - link "Esto es todo lo que deberías tener en cuenta si quieres comprar una camper gran volumen" [ref=e2642] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/motor/reportajes/deberias-tener-cuenta-quieres-comprar-camper-gran-20261116100003-nt.html
+                - paragraph [ref=e2643]: Noelia Soage Madrid
+          - listitem [ref=e2644]:
+            - article [ref=e2645]:
+              - generic [ref=e2646]:
+                - heading [level=2] [ref=e2647]:
+                  - link "Fiat recupera su vocación familiar con Grizzly, Grizzly Fastback y dos 'concepts' que anticipan el futuro de la marca" [ref=e2648] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/motor/novedades/fiat-recupera-vocacion-familiar-grizzly-grizzly-fastback-20261117074001-nt.html
+                - paragraph [ref=e2649]: José Ramón Alonso Trigueros Turín (Italia)
+          - listitem [ref=e2650]:
+            - article [ref=e2651]:
+              - generic [ref=e2652]:
+                - heading [level=2] [ref=e2653]:
+                  - link "Triumph lanza sus Black Days 2026 con descuentos de hasta 4.000 euros en más de 160 motos" [ref=e2654] [cursor=pointer]:
+                    - /url: https://www.elcorreo.com/motor/motos/triumph-lanza-black-days-2026-descuentos-4000-20261116170000-nt.html
+                - paragraph [ref=e2655]: V. D. Barcelona
+    - generic [ref=e2659]:
+      - generic [ref=e2661]:
+        - generic [ref=e2664]:
+          - link [ref=e2669] [cursor=pointer]:
+            - /url: https://www.mujerhoy.com/
+            - img "https://www.mujerhoy.com" [ref=e2670]
+          - article [ref=e2673]:
+            - figure [ref=e2674]:
+              - link [ref=e2675] [cursor=pointer]:
+                - /url: https://www.mujerhoy.com/ideas/carteles-electorales-29n-significado-pp-psoe-vox-frente-amplio-analisis-expertos-20261116063700-nt.html
+                - img "Esto es lo que opinan los expertos en marketing político de los carteles electorales de los partidos" [ref=e2676]
+            - paragraph [ref=e2678]:
+              - link "Esto es lo que opinan los expertos en marketing político de los carteles electorales de los partidos" [ref=e2679] [cursor=pointer]:
+                - /url: https://www.mujerhoy.com/ideas/carteles-electorales-29n-significado-pp-psoe-vox-frente-amplio-analisis-expertos-20261116063700-nt.html
+        - generic [ref=e2682]:
+          - link [ref=e2687] [cursor=pointer]:
+            - /url: https://www.revistasix.es/
+            - img "https://www.revistasix.es/" [ref=e2688]
+          - article [ref=e2691]:
+            - figure [ref=e2692]:
+              - link [ref=e2693] [cursor=pointer]:
+                - /url: https://www.revistasix.es/actualidad/barcelona-conquista-orgullo-mundial-sede-worldpride-2030-20261112170508-nt.html
+                - img "Esta es la ciudad española que acogerá el Orgullo Mundial 2030" [ref=e2694]
+            - paragraph [ref=e2696]:
+              - link "Esta es la ciudad española que acogerá el Orgullo Mundial 2030" [ref=e2697] [cursor=pointer]:
+                - /url: https://www.revistasix.es/actualidad/barcelona-conquista-orgullo-mundial-sede-worldpride-2030-20261112170508-nt.html
+      - generic [ref=e2699]:
+        - generic [ref=e2702]:
+          - link [ref=e2707] [cursor=pointer]:
+            - /url: https://www.welife.es/
+            - img "https://www.welife.es/" [ref=e2708]
+          - article [ref=e2711]:
+            - figure [ref=e2712]:
+              - link [ref=e2713] [cursor=pointer]:
+                - /url: https://www.mujerhoy.com/bienestar/longevidad/asisa-welife-longevidad-granada-ponencias-20261112090000-nt.html/#vca=reg-modulo-tesa
+                - 'img "Cuenta atrás para ASISA Welife Longevidad Granada: no te quedes sin tu entrada" [ref=e2714]'
+            - paragraph [ref=e2716]:
+              - 'link "Cuenta atrás para ASISA Welife Longevidad Granada: no te quedes sin tu entrada" [ref=e2717] [cursor=pointer]':
+                - /url: https://www.mujerhoy.com/bienestar/longevidad/asisa-welife-longevidad-granada-ponencias-20261112090000-nt.html/#vca=reg-modulo-tesa
+        - generic [ref=e2720]:
+          - link [ref=e2725] [cursor=pointer]:
+            - /url: https://www.turium.es/
+            - img "https://www.turium.es/" [ref=e2726]
+          - article [ref=e2729]:
+            - figure [ref=e2730]:
+              - link [ref=e2731] [cursor=pointer]:
+                - /url: https://www.turium.es/destinos/soria-ciudad-castellana-ideal-fin-semana-romanico/
+                - img "La pequeña ciudad castellana ideal para un fin de semana de románico, buen comer y paseos junto al Duero" [ref=e2732]
+            - paragraph [ref=e2734]:
+              - link "La pequeña ciudad castellana ideal para un fin de semana de románico, buen comer y paseos junto al Duero" [ref=e2735] [cursor=pointer]:
+                - /url: https://www.turium.es/destinos/soria-ciudad-castellana-ideal-fin-semana-romanico/
+    - generic [ref=e2738]:
+      - paragraph [ref=e2742]:
+        - link "Pasatiempos" [ref=e2743] [cursor=pointer]:
+          - /url: /pasatiempos/
+      - generic [ref=e2745]:
+        - list [ref=e2747]:
+          - listitem [ref=e2748]:
+            - article [ref=e2749]:
+              - figure [ref=e2750]:
+                - link [ref=e2751] [cursor=pointer]:
+                  - /url: /pasatiempos/sudoku/
+                  - img "Sudoku" [ref=e2752]
+              - generic [ref=e2753]:
+                - heading [level=2] [ref=e2754]:
+                  - link "Sudoku" [ref=e2755] [cursor=pointer]:
+                    - /url: /pasatiempos/sudoku/
+                - list [ref=e2757]:
+                  - listitem [ref=e2758]:
+                    - link [ref=e2759] [cursor=pointer]:
+                      - /url: /pasatiempos/sudoku/mini/
+                  - listitem [ref=e2763]:
+                    - link [ref=e2764] [cursor=pointer]:
+                      - /url: /pasatiempos/sudoku/facil/
+                  - listitem [ref=e2768]:
+                    - link [ref=e2769] [cursor=pointer]:
+                      - /url: /pasatiempos/sudoku/medio/
+                  - listitem [ref=e2773]:
+                    - link [ref=e2774] [cursor=pointer]:
+                      - /url: /pasatiempos/sudoku/dificil/
+          - listitem [ref=e2778]:
+            - article [ref=e2779]:
+              - figure [ref=e2780]:
+                - link [ref=e2781] [cursor=pointer]:
+                  - /url: /pasatiempos/crucigrama/
+                  - img "Crucigrama" [ref=e2782]
+              - generic [ref=e2783]:
+                - heading [level=2] [ref=e2784]:
+                  - link "Crucigrama" [ref=e2785] [cursor=pointer]:
+                    - /url: /pasatiempos/crucigrama/
+                - list [ref=e2787]:
+                  - listitem [ref=e2788]:
+                    - link [ref=e2789] [cursor=pointer]:
+                      - /url: /pasatiempos/crucigrama/mini/
+                  - listitem [ref=e2793]:
+                    - link [ref=e2794] [cursor=pointer]:
+                      - /url: /pasatiempos/crucigrama/facil/
+                  - listitem [ref=e2798]:
+                    - link [ref=e2799] [cursor=pointer]:
+                      - /url: /pasatiempos/crucigrama/medio/
+                  - listitem [ref=e2803]:
+                    - link [ref=e2804] [cursor=pointer]:
+                      - /url: /pasatiempos/crucigrama/dificil/
+          - listitem [ref=e2808]:
+            - article [ref=e2809]:
+              - figure [ref=e2810]:
+                - link [ref=e2811] [cursor=pointer]:
+                  - /url: /pasatiempos/word-guess/
+                  - img "Word Guess" [ref=e2812]
+              - generic [ref=e2813]:
+                - heading [level=2] [ref=e2814]:
+                  - link "Word Guess" [ref=e2815] [cursor=pointer]:
+                    - /url: /pasatiempos/word-guess/
+                - list [ref=e2817]:
+                  - listitem [ref=e2818]:
+                    - link [ref=e2819] [cursor=pointer]:
+                      - /url: /pasatiempos/word-guess/
+          - listitem [ref=e2823]:
+            - article [ref=e2824]:
+              - figure [ref=e2825]:
+                - link [ref=e2826] [cursor=pointer]:
+                  - /url: /pasatiempos/autodefinido/
+                  - img "Autodefinido" [ref=e2827]
+              - generic [ref=e2828]:
+                - heading [level=2] [ref=e2829]:
+                  - link "Autodefinido" [ref=e2830] [cursor=pointer]:
+                    - /url: /pasatiempos/autodefinido/
+                - list [ref=e2832]:
+                  - listitem [ref=e2833]:
+                    - link [ref=e2834] [cursor=pointer]:
+                      - /url: /pasatiempos/autodefinido/mini/
+                  - listitem [ref=e2838]:
+                    - link [ref=e2839] [cursor=pointer]:
+                      - /url: /pasatiempos/autodefinido/medio/
+          - listitem [ref=e2843]:
+            - article [ref=e2844]:
+              - figure [ref=e2845]:
+                - link [ref=e2846] [cursor=pointer]:
+                  - /url: /pasatiempos/rueda-de-palabras/
+                  - img "Rueda de palabras" [ref=e2847]
+              - generic [ref=e2848]:
+                - heading [level=2] [ref=e2849]:
+                  - link "Rueda de palabras" [ref=e2850] [cursor=pointer]:
+                    - /url: /pasatiempos/rueda-de-palabras/
+                - list [ref=e2852]:
+                  - listitem [ref=e2853]:
+                    - link [ref=e2854] [cursor=pointer]:
+                      - /url: /pasatiempos/rueda-de-palabras/
+          - listitem [ref=e2858]:
+            - article [ref=e2859]:
+              - figure [ref=e2860]:
+                - link [ref=e2861] [cursor=pointer]:
+                  - /url: /pasatiempos/sopa-de-letras/
+                  - img "Sopa de letras" [ref=e2862]
+              - generic [ref=e2863]:
+                - heading [level=2] [ref=e2864]:
+                  - link "Sopa de letras" [ref=e2865] [cursor=pointer]:
+                    - /url: /pasatiempos/sopa-de-letras/
+                - list [ref=e2867]:
+                  - listitem [ref=e2868]:
+                    - link [ref=e2869] [cursor=pointer]:
+                      - /url: /pasatiempos/sopa-de-letras/
+        - button
+        - button [ref=e2873] [cursor=pointer]
+    - generic [ref=e2879]:
+      - generic [ref=e2883]:
+        - button "RentingCoches" [ref=e2884] [cursor=pointer]
+        - button "Maestralia" [ref=e2885] [cursor=pointer]
+        - button "Contratar.online" [ref=e2886] [cursor=pointer]
+        - button "CuentaBancaria" [ref=e2887] [cursor=pointer]
+        - button "De Tiendas" [ref=e2888] [cursor=pointer]
+      - generic [ref=e2890]:
+        - link "Formación Maestralia Encuentra en nuestra web el curso que buscas y mejora tu futuro con formación de calidad. Ver más" [ref=e2892] [cursor=pointer]:
+          - /url: https://maestralia.com/?utm_source=terrazas&utm_medium=content&utm_campaign=banner_proyecto&autopen=false&utm_id=elcorreo.com
+          - paragraph [ref=e2893]: Formación
+          - generic [ref=e2894]:
+            - img "Maestralia" [ref=e2896]
+            - paragraph [ref=e2897]: Encuentra en nuestra web el curso que buscas y mejora tu futuro con formación de calidad.
+          - generic [ref=e2898]: Ver más
+        - link [ref=e2900] [cursor=pointer]:
+          - /url: https://maestralia.com/formacion-profesional-fp?utm_source=terrazas&utm_medium=content&utm_campaign=promo_fp&autopen=false&utm_id=elcorreo.com
+          - article [ref=e2901]:
+            - figure [ref=e2902]:
+              - img "Formación Profesional" [ref=e2904]
+            - generic [ref=e2905]:
+              - paragraph [ref=e2906]: Formación Profesional
+              - heading "Título oficial de FP con financiación y prácticas profesionales" [level=3] [ref=e2907]
+              - paragraph [ref=e2908]: Presencial o a distancia, obtén un título 100% oficial.
+              - paragraph [ref=e2909]: Campus virtual
+        - link [ref=e2911] [cursor=pointer]:
+          - /url: https://maestralia.com/cursos/programacion-python-seas-online?utm_source=terrazas&utm_medium=content&utm_campaign=python&autopen=false&utm_id=elcorreo.com
+          - article [ref=e2912]:
+            - figure [ref=e2913]:
+              - img "Cursos de Python" [ref=e2915]
+            - generic [ref=e2916]:
+              - paragraph [ref=e2917]: Programación
+              - heading "Fórmate en Python y accede a un sector en constante crecimiento" [level=3] [ref=e2918]
+              - paragraph [ref=e2919]: Curso bonificable a través de Fundae.
+              - paragraph [ref=e2920]: 100% Online
+        - link [ref=e2922] [cursor=pointer]:
+          - /url: https://maestralia.com/cursos/curso-auxiliar-tecnico-veterinario-nubika?utm_source=terrazas&utm_medium=content&utm_campaign=veterinaria&autopen=false&utm_id=elcorreo.com
+          - article [ref=e2923]:
+            - figure [ref=e2924]:
+              - img "Curso de Auxiliar Técnico Veterinario" [ref=e2926]
+            - generic [ref=e2927]:
+              - paragraph [ref=e2928]: Auxiliar Técnico Veterinario
+              - heading "Trabaja en centros veterinarios con esta formación especializada" [level=3] [ref=e2929]
+              - paragraph [ref=e2930]: Incluye talleres prácticos presenciales
+              - paragraph [ref=e2931]: Telepresencial
+        - link [ref=e2933] [cursor=pointer]:
+          - /url: https://maestralia.com/cursos/master-marketing-deportivo-masterd?utm_source=terrazas&utm_medium=content&utm_campaign=banner_promocion&autopen=false&utm_id=elcorreo.com
+          - img "Máster en SEM y SEO" [ref=e2934]
+    - generic [ref=e2939]:
+      - paragraph [ref=e2943]: Lo más leído
+      - list [ref=e2945]:
+        - listitem [ref=e2946]:
+          - generic [ref=e2947]: "1."
+          - link "Mbappé, de potes por Durango con Ester Expósito" [ref=e2948] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/bizkaia/mbappe-potes-durango-ester-exposito-20261116181459-nt.html#vtm_modulosEngag=lomas::noticia:1
+        - listitem [ref=e2949]:
+          - generic [ref=e2950]: "2."
+          - link "Broncano, muy contundente, responde a Vox por los «40 minutos secuestrados» de la entrevista a Abascal" [ref=e2951] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/gente-estilo/broncano-contundente-responde-vox-minutos-secuestrados-entrevista-20261117073755-nt.html#vtm_modulosEngag=lomas::noticia:2
+        - listitem [ref=e2952]:
+          - generic [ref=e2953]: "3."
+          - 'link "Esther Martínez: «Muchas mujeres sufren el síndrome del impostor, a mí me ha pasado»" [ref=e2954] [cursor=pointer]':
+            - /url: https://www.elcorreo.com/politica/esther-martinez-mujeres-sufren-sindrome-impostor-pasado-20261117010134-nt.html#vtm_modulosEngag=lomas::noticia:3
+        - listitem [ref=e2955]:
+          - generic [ref=e2956]: "4."
+          - link "Un trabajador vasco consigue una pensión de 3.260 euros brutos más un complemento de 1.470 tras denegársela la Seguridad Social" [ref=e2957] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/economia/tu-economia/trabajador-vasco-consigue-pension-3260-euros-brutos-20261116103445-nt.html#vtm_modulosEngag=lomas::noticia:4
+        - listitem [ref=e2958]:
+          - generic [ref=e2959]: "5."
+          - link "Medio millar de pasajeros duermen en el aeropuerto de Loiu tras cancelarse más de una decena de vuelos por el viento" [ref=e2960] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/bizkaia/medio-millar-pasajeros-duermen-aeropuerto-loiu-tras-20261117072359-nt.html#vtm_modulosEngag=lomas::noticia:5
+        - listitem [ref=e2961]:
+          - generic [ref=e2962]: "6."
+          - link "El Supremo da la razón al Athletic y al Madrid contra LaLiga" [ref=e2963] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/athletic/supremo-razon-athletic-madrid-laliga-20261117164046-nt.html#vtm_modulosEngag=lomas::noticia:6
+        - listitem [ref=e2964]:
+          - generic [ref=e2965]: "7."
+          - link "Denuncian al fiscal irregularidades en el bloque de pisos donde ha comprado el alcalde de Basauri" [ref=e2966] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/bizkaia/nervion/denuncian-ayuntamiento-basauri-varias-irregularidades-urbanisticas-20261116200351-nt.html#vtm_modulosEngag=lomas::noticia:7
+        - listitem [ref=e2967]:
+          - generic [ref=e2968]: "8."
+          - link "La ministra de Educación se defiende por alquilar desde 2012 su piso de protección oficial en Toledo" [ref=e2969] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/politica/ministra-educacion-defiende-alquilar-2012-piso-proteccion-20261116144912-ntrc.html#vtm_modulosEngag=lomas::noticia:8
+        - listitem [ref=e2970]:
+          - generic [ref=e2971]: "9."
+          - link "Muere Blas Ziarreta, histórico entrenador del fútbol vizcaíno y figura clave en Lezama" [ref=e2972] [cursor=pointer]:
+            - /url: https://www.elcorreo.com/deportes/futbol/muere-blas-ziarreta-historico-entrenador-futbol-vizcaino-20261117102714-nt.html#vtm_modulosEngag=lomas::noticia:9
+        - listitem [ref=e2973]:
+          - generic [ref=e2974]: "10."
+          - 'link "Un hombre ataca con un cuchillo al dueño y a los clientes de un bar de Bilbao: «No quería pagar la cerveza»" [ref=e2975] [cursor=pointer]':
+            - /url: https://www.elcorreo.com/bizkaia/hombre-ataca-cuchillo-dueno-clientes-bar-bilbao-20261116135900-nt.html#vtm_modulosEngag=lomas::noticia:10
+  - contentinfo [ref=e2980]:
+    - generic [ref=e2981]:
+      - generic [ref=e2982]:
+        - generic [ref=e2983]:
+          - generic [ref=e2984]:
+            - paragraph [ref=e2985]:
+              - text: Copyright © DIARIO EL CORREO, S.A.
+              - generic [ref=e2986]: Sociedad Unipersonal.
+              - generic [ref=e2987]: C/ Gran Vía 45, 3ª planta, 48011 Bilbao
+            - link [ref=e2988] [cursor=pointer]:
+              - /url: https://www.elcorreo.com
+              - img "Logo" [ref=e2989]
+          - list [ref=e2991]:
+            - listitem [ref=e2992]:
+              - link [ref=e2993] [cursor=pointer]:
+                - /url: https://www.facebook.com/ElCorreo/
+            - listitem [ref=e2997]:
+              - link [ref=e2998] [cursor=pointer]:
+                - /url: https://twitter.com/elcorreo_com
+            - listitem [ref=e3002]:
+              - link [ref=e3003] [cursor=pointer]:
+                - /url: https://www.instagram.com/elcorreo_com
+            - listitem [ref=e3007]:
+              - link [ref=e3008] [cursor=pointer]:
+                - /url: https://es.linkedin.com/company/el-correo
+            - listitem [ref=e3012]:
+              - link [ref=e3013] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@elcorreo_com
+            - listitem [ref=e3017]:
+              - link [ref=e3018] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCltiNzw7kwGZWZa0476j4jA
+        - generic [ref=e3022]:
+          - paragraph [ref=e3023]: Descargar la app
+          - generic [ref=e3024]:
+            - link [ref=e3025] [cursor=pointer]:
+              - /url: https://apps.apple.com/es/app/el-correo/id323858893
+            - link [ref=e3029] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.vocento.correovizcaya
+      - generic [ref=e3033]:
+        - list [ref=e3036]:
+          - listitem [ref=e3037]:
+            - link "Contactar" [ref=e3038] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/contacta.html
+          - listitem [ref=e3039]:
+            - link "Quiénes somos" [ref=e3040] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/quienes-somos.html
+          - listitem [ref=e3041]:
+            - link "Aviso legal" [ref=e3042] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/aviso-legal.html
+          - listitem [ref=e3043]:
+            - link "Accesibilidad" [ref=e3044] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/accesibilidad.html
+          - listitem [ref=e3045]:
+            - link "Reglamento UE 2024/1083" [ref=e3046] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/reglamento-emfa.html
+          - listitem [ref=e3047]:
+            - link "Condiciones de uso" [ref=e3048] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/condiciones-uso.html
+          - listitem [ref=e3049]:
+            - link "Política de privacidad" [ref=e3050] [cursor=pointer]:
+              - /url: https://www.vocento.com/politica-privacidad/
+          - listitem [ref=e3051]:
+            - link "Publicidad" [ref=e3052] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/publicidad.html
+          - listitem [ref=e3053]:
+            - link "Mapa web" [ref=e3054] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/mapa-web.html
+          - listitem [ref=e3055]:
+            - link "Compromisos editoriales" [ref=e3056] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/compromisos-periodisticos.html
+          - listitem [ref=e3057]:
+            - link "Política de cookies" [ref=e3058] [cursor=pointer]:
+              - /url: /
+        - list [ref=e3061]:
+          - listitem [ref=e3062]:
+            - link "Oferplan Bizkaia" [ref=e3063] [cursor=pointer]:
+              - /url: https://oferplan.elcorreo.com/#ns_source=elcorreo&ns_mchannel=servicios_bizkaia&ns_linkname=oferplan_link&ns_campaign=oferplanpubli&ns_fee=0
+          - listitem [ref=e3064]:
+            - link "Blogs" [ref=e3065] [cursor=pointer]:
+              - /url: https://blogs.elcorreo.com/
+          - listitem [ref=e3066]:
+            - link "Pintxos en Bilbao" [ref=e3067] [cursor=pointer]:
+              - /url: https://jantour.elcorreo.com/restaurantes/bizkaia/bilbao/pintxos-tapas/
+          - listitem [ref=e3068]:
+            - link "Recetas" [ref=e3069] [cursor=pointer]:
+              - /url: https://servicios.elcorreo.com/gastronomia/listado-recetas.htm
+          - listitem [ref=e3070]:
+            - link "De tiendas" [ref=e3071] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/de-tiendas/
+          - listitem [ref=e3072]:
+            - link "Pasatiempos" [ref=e3073] [cursor=pointer]:
+              - /url: https://pasatiempos.elcorreo.com/
+          - listitem [ref=e3074]:
+            - link "Conciertos en Bilbao" [ref=e3075] [cursor=pointer]:
+              - /url: https://agenda.elcorreo.com/eventos/bizkaia/conciertos/listado.html
+          - listitem [ref=e3076]:
+            - link "Videojuegos" [ref=e3077] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/tecnologia/fs-gamer/
+          - listitem [ref=e3078]:
+            - link "Festivales" [ref=e3079] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/festivales/
+          - listitem [ref=e3080]:
+            - link "Puntos de venta" [ref=e3081] [cursor=pointer]:
+              - /url: https://info.elcorreo.com/vayasdondevayas/vayas/vizcaya/
+          - listitem [ref=e3082]:
+            - link "La Tienda" [ref=e3083] [cursor=pointer]:
+              - /url: https://promociones.elcorreo.com/
+          - listitem [ref=e3084]:
+            - link "Horario de misas" [ref=e3085] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/bizkaia/servicios/misas/
+          - listitem [ref=e3086]:
+            - link "Estaciones de esquí" [ref=e3087] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/planes/canal-esqui/estaciones/
+          - listitem [ref=e3088]:
+            - link "Directorio de empresas" [ref=e3089] [cursor=pointer]:
+              - /url: https://empresas.elcorreo.com/bizkaia
+          - listitem [ref=e3090]:
+            - link "Ofertas Internet" [ref=e3091] [cursor=pointer]:
+              - /url: https://internet.elcorreo.com/
+          - listitem [ref=e3092]:
+            - link "Clasificados" [ref=e3093] [cursor=pointer]:
+              - /url: https://www.elcorreoclasificados.com/
+          - listitem [ref=e3094]:
+            - link "La Mirilla" [ref=e3095] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/temas/generales/la-mirilla.html
+          - listitem [ref=e3096]:
+            - link "Jaiak" [ref=e3097] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/jaiak/
+          - listitem [ref=e3098]:
+            - link "Aste Nagusia" [ref=e3099] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/aste-nagusia-bilbao/
+          - listitem [ref=e3100]:
+            - link "Startinnova" [ref=e3101] [cursor=pointer]:
+              - /url: https://www.elcorreo.com/startinnova/
+          - listitem [ref=e3102]:
+            - link "Restaurantes de Bilbao" [ref=e3103] [cursor=pointer]:
+              - /url: https://jantour.elcorreo.com/restaurantes/bizkaia/bilbao/
+      - generic [ref=e3105]:
+        - link [ref=e3107] [cursor=pointer]:
+          - /url: https://www.vocento.com/
+          - img "Logo" [ref=e3108]
+        - button [ref=e3109] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | const { test, expect } = require('@playwright/test')
+  2  | 
+  3  | // To run current file test scenarios in parallel (usually specs would run in parallel, and scenarios inside a spec run in sequence)
+  4  | // test.describe.configure({mode:'parallel'})
+  5  | // When we indicate SERIAL scenarios will run in sequence (as it does by default) with a difference: when a scenario fails, 
+  6  | // next scenarios will not be executed (this is good if we have dependencies)
+  7  | test.describe.configure({mode:'serial'})
+  8  | 
+  9  | test("Popup validations", async ({ page }) => {
+  10 |     await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
+  11 |     // await page.goto("https://google.com/")
+  12 |     // await page.goBack();
+  13 |     // await page.goForward();
+  14 |     await expect(page.locator('#displayed-text')).toBeVisible();
+  15 |     await page.screenshot({ path: 'screenshotDiego0.png' })
+  16 |     await page.locator('#displayed-text').screenshot({ path: 'screenshotDiego1.png' });
+  17 |     await page.locator('#hide-textbox').click();
+  18 |     await expect(page.locator('#displayed-text')).toBeHidden();
+  19 |     //Screenshot from all page:
+  20 |     await page.screenshot({ path: 'screenshotDiego2.png' })
+  21 |     await page.locator('#show-textbox').click();
+  22 |     await expect(page.locator('#displayed-text')).toBeVisible();
+  23 | 
+  24 | 
+  25 |     await page.locator('#confirmbtn').click();
+  26 |     // Event dialog is displayed. The first argument is the event 'dialog'
+  27 |     page.on('dialog', dialog => dialog.accept())
+  28 |     // page.on('dialog',dialog => dialog.dismiss())
+  29 | 
+  30 |     await page.locator('#mousehover').hover();
+  31 | 
+  32 |     const framesPage = page.frameLocator('#courses-iframe')
+  33 | 
+  34 |     // when there are more than 2 elements in the screen but only one is visible, we can choose the visible one:
+  35 |     await framesPage.locator('li a[href*="lifetime-access"]:visible').click();
+  36 | 
+  37 |     // with this first locator we can get expected value, that is the number of subscribers in a longer string. But we can also get the value by splitting and getting second position: Join 13,522 Happy Subscibers!
+  38 |     // const textCheck = await framesPage.locator('.text h2 span').textContent();
+  39 |     const textCheck = await framesPage.locator('.text h2').textContent();
+  40 |     console.log(textCheck.split("")[1]);
+  41 | 
+  42 | 
+  43 | 
+  44 | });
+  45 | 
+  46 | test("@Web Visual inspection", async ({ page }) => {
+  47 |     await page.goto("https://www.elcorreo.com");
+> 48 |     expect(await page.screenshot()).toMatchSnapshot('landing.png');
+     |                                     ^ Error: expect(Buffer).toMatchSnapshot(expected) failed
+  49 |     // Reference snapshot is stored in /tests/006-MoreValidations.spec.js-snapshots
+  50 | });
+```

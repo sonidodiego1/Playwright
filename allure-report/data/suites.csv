@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6612","@Web Visual inspection","","2026-11-22","passed","2026-11-22","","006-MoreValidations.spec.js","",""
+"","8377","@Web Client App login","","2026-11-22","passed","2026-11-22","","022-clientAppPOM.spec.js","",""
+"","9273","@Web Browser content playwright test","","2026-11-22","passed","2026-11-22","","002-UIBasictest.spec.js","",""

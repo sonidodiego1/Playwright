@@ -1,0 +1,5 @@
+Created event: "Test Event 1794950425005"
+Seats before booking: 50
+Booking confirmed. Ref: T-JFUQ09
+Booking card found in My Bookings for ref: T-JFUQ09
+Seats after booking: 49

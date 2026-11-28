@@ -1,0 +1,1 @@
+[{"name":"Jenkins","type":"jenkins","url":"http://localhost:9090/","buildOrder":20,"buildName":"PlaywrightFramework #20","buildUrl":"http://localhost:9090/job/PlaywrightFramework/20/display/redirect","reportName":"AllureReport","reportUrl":"http://localhost:9090/job/PlaywrightFramework/20/allure"}]

@@ -1,0 +1,29 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test --config playwright.config.js tests/ --reporter=line,allure-playwright",
+    "webTests": "npx playwright test --config playwright.config.js --grep \"@Web\" --reporter=line,allure-playwright",
+    "APITests": "npx playwright test --config playwright.config.js --grep \"@API\"",
+    "mobileViewport": "npx playwright test --config playwright.config.js --headed",
+    "CucumberRegression": "npx cucumber-js features/Ecommerce.feature --tags @Regression --retry 1 --parallel 2 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.20.2",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.14.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
