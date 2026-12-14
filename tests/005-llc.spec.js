@@ -20,9 +20,9 @@ test('Playwright special locators', async ({ page }) => {
 
 test('Playwright test level timeout', async ({ page }) => {
     // While default timeout for test case is 30 seconds, to any specific test case we can indicate a different timeout
-    test.setTimeout(60000)
+    page.setDefaultTimeout(90000)
     // default timeout for actions/watis in the page
-    page.setTimeout(90000)
+    // page.setTimeout(90000)
     const slowExpect = expect.configure({timeout: 9000})
 
     await page.goto("https://www.rahulshettyacademy.com/angularpractice/");
@@ -36,7 +36,7 @@ test('Playwright test level timeout', async ({ page }) => {
     // We can override default time for specific test step by indicating: { timeout: 10_000 }
     slowExpect(await page.getByText('Success! The Form has been submitted successfully!.')).toBeVisible();
     await page.getByRole("link",{name: "Shop"}).click();
-    await expect(page.locator("h1.my-4")).toHaveText("Shop")
+    await expect(page.locator("h1.my-4")).toHaveText("Shop Name")
     await page.locator("app-card").filter({hasText:"Nokia Edge"}).getByRole("button").click();
 
 
